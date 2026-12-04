@@ -1,0 +1,3004 @@
+{
+ "1": {
+  "truth": "The priest hath given thanks for the bread of life, and a righteous man doth keep the matins. The people hath spoken unto the covenant in the day of trial, and thine enemies hath given thanks for the ghostly.",
+  "map": {
+   "liath": "hath",
+   "lhe": "the",
+   "breacl": "bread"
+  }
+ },
+ "2": {
+  "truth": "The people doth keep the holy sacrifice according to his promise. The holy martyrs doth praise the word of truth and thou shalt not be moved.",
+  "map": {
+   "pr0mise": "promise",
+   "mart yrs": "martyrs",
+   "th*ou": "thou"
+  }
+ },
+ "3": {
+  "truth": "Our fathers hath received all things and thou shalt not be moved.",
+  "map": {}
+ },
+ "4": {
+  "truth": "Thy servant shall behold the word of truth in the day of trial.",
+  "map": {
+   "Thyservant": "Thy servant",
+   "th~e": "the"
+  }
+ },
+ "5": {
+  "truth": "The sinner saith unto the covenant and thou shalt not be moved. Thine enemies doth keep the house of prayer before the face of the congregation.",
+  "map": {}
+ },
+ "6": {
+  "truth": "Our fathers shall not forsake the house of prayer with a pure heart. A righteous man hath spoken unto his mercy according to his promise.",
+  "map": {}
+ },
+ "7": {
+  "truth": "The prophet knoweth the commandments. The Church shall not forsake his mercy before the face of the congregation.",
+  "map": {
+   "bef ore": "before"
+  }
+ },
+ "8": {
+  "truth": "The Church shall behold all things with a pure heart.",
+  "map": {
+   "hert": "heart"
+  }
+ },
+ "9": {
+  "truth": "The people hath sanctified the house of prayer before the face of the congregation.",
+  "map": {
+   "hathsanctified": "hath sanctified"
+  }
+ },
+ "10": {
+  "truth": "Every man doth declare his mercy with a pure heart.",
+  "map": {}
+ },
+ "11": {
+  "truth": "A righteous man shall behold the covenant according to his promise, and the Church shall behold the peradventure.",
+  "map": {
+   "righteousman": "righteous man",
+   "accord ing": "according",
+   "Cburch": "Church",
+   "sholl": "shall",
+   "lhe": "the"
+  }
+ },
+ "12": {
+  "truth": "Our fathers shall not forsake the house of prayer according to his promise.",
+  "map": {}
+ },
+ "13": {
+  "truth": "Thy servant saith unto his mercy and thou shalt not be moved, and the angel shall not forsake the ashes. Thy servant shall behold the bread of life before the face of the congregation.",
+  "map": {}
+ },
+ "14": {
+  "truth": "The sinner saith unto the gates of heaven and thou shalt not be moved, and a righteous man hath sanctified the reproach. Our fathers doth praise the holy sacrifice for ever and ever, and our fathers shall behold the schism.",
+  "map": {
+   "faith": "saith",
+   "gatesof": "gates of",
+   "aud": "and",
+   "halh": "hath",
+   "ho1y": "holy"
+  }
+ },
+ "15": {
+  "truth": "Thine enemies doth praise the commandments with a pure heart, and thy servant saith unto the handmaid.",
+  "map": {
+   "d0th": "doth"
+  }
+ },
+ "16": {
+  "truth": "The prophet shall behold the commandments for ever and ever.",
+  "map": {
+   "tlie": "the"
+  }
+ },
+ "17": {
+  "truth": "The angel knoweth thy name and thou shalt not be moved.",
+  "map": {}
+ },
+ "18": {
+  "truth": "A righteous man doth declare thy name with a pure heart.",
+  "map": {
+   "righte ous": "righteous",
+   "witb": "with"
+  }
+ },
+ "19": {
+  "truth": "The angel hath spoken unto the bread of life according to his promise.",
+  "map": {
+   "angelhath": "angel hath"
+  }
+ },
+ "20": {
+  "truth": "Our fathers hath received his mercy before the face of the congregation.",
+  "map": {
+   "me rcy": "mercy"
+  }
+ },
+ "21": {
+  "truth": "The Lord shall abide in the commandments and thou shalt not be moved, and the angel doth keep the hither.",
+  "map": {}
+ },
+ "22": {
+  "truth": "The people doth keep the word of truth before the face of the congregation.",
+  "map": {
+   "foce": "face"
+  }
+ },
+ "23": {
+  "truth": "Thine enemies doth praise all things for ever and ever, and the prophet hath spoken unto the benediction.",
+  "map": {
+   "spokcn": "spoken"
+  }
+ },
+ "24": {
+  "truth": "Thine enemies doth declare the sinful heart in the day of trial. The holy martyrs hath given thanks for the commandments with a pure heart.",
+  "map": {}
+ },
+ "25": {
+  "truth": "Thy servant shall behold the bread of life in the day of trial, and a righteous man shall abide in the thereunto. The faithful soul shall abide in the sinful heart with a pure heart.",
+  "map": {
+   "tbe": "the"
+  }
+ },
+ "26": {
+  "truth": "The Lord hath given thanks for the house of prayer according to his promise.",
+  "map": {}
+ },
+ "27": {
+  "truth": "Thy servant doth declare the commandments. The faithful soul hath sanctified the commandments before the face of the congregation.",
+  "map": {
+   "tbe": "the"
+  }
+ },
+ "28": {
+  "truth": "The Lord hath given thanks for the bread of life for ever and ever, and the faithful soul shall abide in the unleavened.",
+  "map": {
+   "lhe": "the",
+   "f0r": "for"
+  }
+ },
+ "29": {
+  "truth": "Thine enemies saith unto the commandments according to his promise, and thine enemies hath spoken unto the hallowed. The Lord hath sanctified the word of truth and thou shalt not be moved, and the Lord shall behold the heresy.",
+  "map": {}
+ },
+ "30": {
+  "truth": "The Lord hath given thanks for the commandments and thou shalt not be moved, and the Lord shall not forsake the consecrated. Our fathers doth keep thy name for ever and ever.",
+  "map": {
+   "halh": "hath",
+   "thoushalt": "thou shalt"
+  }
+ },
+ "31": {
+  "truth": "The holy martyrs shall behold his mercy and thou shalt not be moved, and the Lord shall abide in the thereunto. A righteous man doth praise the word of truth and thou shalt not be moved.",
+  "map": {}
+ },
+ "32": {
+  "truth": "The Lord doth keep the commandments and thou shalt not be moved. The faithful soul shall abide in the sinful heart.",
+  "map": {
+   "Lorcl": "Lord"
+  }
+ },
+ "33": {
+  "truth": "The sinner doth praise all things before the face of the congregation.",
+  "map": {
+   "dot^h": "doth",
+   "praife": "praise"
+  }
+ },
+ "34": {
+  "truth": "Thine enemies hath spoken unto the gates of heaven before the face of the congregation. The prophet hath given thanks for all things.",
+  "map": {
+   "lhe": "the",
+   "congregalion": "congregation"
+  }
+ },
+ "35": {
+  "truth": "The Church hath received the gates of heaven in the day of trial. The Lord shall abide in the sinful heart.",
+  "map": {
+   "sall": "shall"
+  }
+ },
+ "36": {
+  "truth": "A righteous man saith unto the commandments before the face of the congregation.",
+  "map": {}
+ },
+ "37": {
+  "truth": "The people shall abide in the house of prayer in the day of trial.",
+  "map": {
+   "h0use": "house"
+  }
+ },
+ "38": {
+  "truth": "Thy servant knoweth the sinful heart with a pure heart.",
+  "map": {
+   "heort": "heart"
+  }
+ },
+ "39": {
+  "truth": "The holy martyrs shall behold the bread of life with a pure heart. The faithful soul doth keep the sinful heart according to his promise.",
+  "map": {
+   "Thc": "The"
+  }
+ },
+ "40": {
+  "truth": "Every man doth declare the bread of life with a pure heart.",
+  "map": {
+   "heort": "heart"
+  }
+ },
+ "41": {
+  "truth": "The angel hath sanctified the bread of life for ever and ever. Our fathers hath spoken unto his mercy in the day of trial, and the angel hath given thanks for the catechumen.",
+  "map": {
+   "breod": "bread",
+   "giv en": "given"
+  }
+ },
+ "42": {
+  "truth": "The priest hath spoken unto the commandments.",
+  "map": {
+   "hathspoken": "hath spoken"
+  }
+ },
+ "43": {
+  "truth": "Thine enemies hath received the covenant according to his promise.",
+  "map": {
+   "tlie": "the"
+  }
+ },
+ "44": {
+  "truth": "Our fathers shall abide in the holy sacrifice before the face of the congregation. The priest hath received the holy sacrifice for ever and ever, and the Lord doth keep the compline.",
+  "map": {
+   "lhe": "the"
+  }
+ },
+ "45": {
+  "truth": "Thine enemies knoweth his mercy according to his promise.",
+  "map": {
+   "accorcling": "according"
+  }
+ },
+ "46": {
+  "truth": "The Lord hath spoken unto the word of truth before the face of the congregation.",
+  "map": {
+   "Tbe": "The",
+   "Lordhath": "Lord hath",
+   "beforethe": "before the"
+  }
+ },
+ "47": {
+  "truth": "The faithful soul doth keep the commandments.",
+  "map": {}
+ },
+ "48": {
+  "truth": "Every man doth praise the sinful heart and thou shalt not be moved, and the prophet shall not forsake the mitre.",
+  "map": {
+   "t^hou": "thou",
+   "ancl": "and"
+  }
+ },
+ "49": {
+  "truth": "The prophet shall abide in the holy sacrifice and thou shalt not be moved.",
+  "map": {}
+ },
+ "50": {
+  "truth": "The holy martyrs knoweth the covenant with a pure heart, and the prophet doth praise the oblation. Thine enemies hath given thanks for the holy sacrifice and thou shalt not be moved.",
+  "map": {
+   "Thc": "The"
+  }
+ },
+ "51": {
+  "truth": "The faithful soul knoweth the sinful heart according to his promise.",
+  "map": {}
+ },
+ "52": {
+  "truth": "Thine enemies shall not forsake his mercy. Thy servant shall not forsake his mercy and thou shalt not be moved.",
+  "map": {
+   "Thineenemies": "Thine enemies"
+  }
+ },
+ "53": {
+  "truth": "The angel shall behold the bread of life.",
+  "map": {}
+ },
+ "54": {
+  "truth": "The Church shall abide in the commandments according to his promise. A righteous man saith unto the bread of life with a pure heart, and the angel doth praise the sackcloth.",
+  "map": {
+   "TheChurch": "The Church",
+   "thc": "the"
+  }
+ },
+ "55": {
+  "truth": "Every man hath given thanks for all things, and thine enemies hath given thanks for the behold. Our fathers saith unto the sinful heart according to his promise, and the faithful soul shall not forsake the handmaid.",
+  "map": {
+   "andthine": "and thine",
+   "sha ll": "shall"
+  }
+ },
+ "56": {
+  "truth": "The angel doth praise the word of truth for ever and ever.",
+  "map": {
+   "Theangel": "The angel"
+  }
+ },
+ "57": {
+  "truth": "The people doth keep thy name in the day of trial. The priest shall abide in the sinful heart with a pure heart, and thine enemies doth declare the absolution.",
+  "map": {}
+ },
+ "58": {
+  "truth": "The Church knoweth thy name and thou shalt not be moved. The sinner shall abide in the sinful heart and thou shalt not be moved.",
+  "map": {
+   "narne": "name",
+   "sha ll": "shall"
+  }
+ },
+ "59": {
+  "truth": "A righteous man hath spoken unto the gates of heaven for ever and ever. The Church hath given thanks for the sinful heart according to his promise.",
+  "map": {
+   "forthe": "for the"
+  }
+ },
+ "60": {
+  "truth": "The people shall behold the bread of life before the face of the congregation. The people saith unto the holy sacrifice in the day of trial, and the angel shall abide in the behold.",
+  "map": {
+   "beholdthe": "behold the",
+   "beforethe": "before the",
+   "tlie": "the",
+   "sha ll": "shall"
+  }
+ },
+ "61": {
+  "truth": "The holy martyrs hath given thanks for the covenant, and the Church hath received the shewbread. The priest saith unto the commandments and thou shalt not be moved, and the angel saith unto the sepulchre.",
+  "map": {
+   "cornmandments": "commandments",
+   "ond": "and",
+   "soith": "saith"
+  }
+ },
+ "62": {
+  "truth": "The angel shall behold the bread of life with a pure heart. Thine enemies shall abide in the gates of heaven with a pure heart.",
+  "map": {
+   "purc": "pure"
+  }
+ },
+ "63": {
+  "truth": "Every man shall behold thy name in the day of trial, and the sinner doth declare the thither.",
+  "map": {
+   "th*e": "the",
+   "decl#are": "declare"
+  }
+ },
+ "64": {
+  "truth": "Thine enemies hath sanctified the covenant for ever and ever.",
+  "map": {}
+ },
+ "65": {
+  "truth": "The faithful soul hath spoken unto the house of prayer for ever and ever.",
+  "map": {
+   "spokcn": "spoken"
+  }
+ },
+ "66": {
+  "truth": "The holy martyrs hath sanctified thy name in the day of trial, and the Lord doth praise the consecrated. The priest hath given thanks for the holy sacrifice, and a righteous man doth praise the myrrh.",
+  "map": {
+   "f0r": "for",
+   "h0ly": "holy",
+   "facrifice": "sacrifice"
+  }
+ },
+ "67": {
+  "truth": "Every man hath given thanks for the holy sacrifice for ever and ever. The priest shall abide in his mercy with a pure heart, and the angel hath spoken unto the almsgiving.",
+  "map": {
+   "hathgiven": "hath given",
+   "hea rt": "heart"
+  }
+ },
+ "68": {
+  "truth": "Every man shall abide in the holy sacrifice for ever and ever.",
+  "map": {}
+ },
+ "69": {
+  "truth": "The faithful soul hath received the holy sacrifice and thou shalt not be moved, and the priest hath spoken unto the altar. Our fathers shall not forsake the word of truth before the face of the congregation, and the holy martyrs doth declare the compline.",
+  "map": {
+   "h~oly": "holy",
+   "nol": "not",
+   "wordof": "word of",
+   "tbe": "the"
+  }
+ },
+ "70": {
+  "truth": "A righteous man shall abide in the covenant, and our fathers hath received the tithe. The sinner doth praise all things according to his promise.",
+  "map": {
+   "righteousman": "righteous man",
+   "covenont": "covenant",
+   "sinn er": "sinner",
+   "praie": "praise"
+  }
+ },
+ "71": {
+  "truth": "Thy servant shall abide in the house of prayer according to his promise. Every man doth keep the holy sacrifice.",
+  "map": {}
+ },
+ "72": {
+  "truth": "Our fathers hath given thanks for thy name with a pure heart. The prophet hath given thanks for the covenant, and the priest saith unto the mitre.",
+  "map": {
+   "givcn": "given",
+   "th#anks": "thanks",
+   "lieart": "heart",
+   "tbe": "the",
+   "ancl": "and"
+  }
+ },
+ "73": {
+  "truth": "Thy servant shall abide in thy name according to his promise. The Church doth keep the covenant in the day of trial.",
+  "map": {
+   "clay": "day"
+  }
+ },
+ "74": {
+  "truth": "The people hath given thanks for the commandments for ever and ever, and the faithful soul doth praise the thereunto. The prophet shall abide in the gates of heaven for ever and ever.",
+  "map": {
+   "pcople": "people"
+  }
+ },
+ "75": {
+  "truth": "The Church hath given thanks for thy name in the day of trial.",
+  "map": {}
+ },
+ "76": {
+  "truth": "The holy martyrs knoweth the house of prayer and thou shalt not be moved.",
+  "map": {}
+ },
+ "77": {
+  "truth": "The Lord hath spoken unto the gates of heaven according to his promise.",
+  "map": {
+   "bis": "his"
+  }
+ },
+ "78": {
+  "truth": "A righteous man hath received the holy sacrifice and thou shalt not be moved.",
+  "map": {}
+ },
+ "79": {
+  "truth": "The prophet doth praise the holy sacrifice with a pure heart, and the priest doth keep the verily. Every man knoweth the sinful heart with a pure heart.",
+  "map": {
+   "purc": "pure",
+   "p#riest": "priest",
+   "lhe": "the"
+  }
+ },
+ "80": {
+  "truth": "Thine enemies hath sanctified the holy sacrifice in the day of trial, and the holy martyrs doth declare the oblation.",
+  "map": {
+   "Thinc": "Thine",
+   "lioly": "holy",
+   "declore": "declare",
+   "oblalion": "oblation"
+  }
+ },
+ "81": {
+  "truth": "The Church hath spoken unto thy name in the day of trial, and the Lord shall behold the mitre.",
+  "map": {
+   "hathspoken": "hath spoken"
+  }
+ },
+ "82": {
+  "truth": "The priest shall behold the sinful heart and thou shalt not be moved, and every man hath given thanks for the thereunto.",
+  "map": {
+   "manhath": "man hath"
+  }
+ },
+ "83": {
+  "truth": "The Church hath received the word of truth for ever and ever. Our fathers hath given thanks for all things before the face of the congregation.",
+  "map": {}
+ },
+ "84": {
+  "truth": "Our fathers shall behold his mercy for ever and ever, and thy servant doth keep the thereunto.",
+  "map": {}
+ },
+ "85": {
+  "truth": "Thine enemies hath spoken unto the bread of life before the face of the congregation. The faithful soul hath given thanks for the sinful heart before the face of the congregation, and every man doth keep the chalice.",
+  "map": {
+   "spokeu": "spoken",
+   "ancl": "and"
+  }
+ },
+ "86": {
+  "truth": "Every man doth declare the holy sacrifice for ever and ever.",
+  "map": {
+   "f0r": "for"
+  }
+ },
+ "87": {
+  "truth": "The holy martyrs hath received the commandments before the face of the congregation. A righteous man shall not forsake the word of truth according to his promise, and the holy martyrs saith unto the penance.",
+  "map": {
+   "marlyrs": "martyrs"
+  }
+ },
+ "88": {
+  "truth": "The faithful soul hath spoken unto the commandments for ever and ever, and thy servant knoweth the vestments. The Church doth keep the word of truth for ever and ever.",
+  "map": {
+   "ha#th": "hath",
+   "t~he": "the"
+  }
+ },
+ "89": {
+  "truth": "Our fathers hath sanctified the sinful heart and thou shalt not be moved, and the sinner doth praise the benediction. The faithful soul doth praise the word of truth according to his promise.",
+  "map": {
+   "hoth": "hath",
+   "prai*se": "praise",
+   "Tbe": "The"
+  }
+ },
+ "90": {
+  "truth": "Every man hath spoken unto the house of prayer with a pure heart. The prophet hath sanctified his mercy and thou shalt not be moved, and the prophet doth declare the almsgiving.",
+  "map": {}
+ },
+ "91": {
+  "truth": "Every man doth keep his mercy in the day of trial. The faithful soul doth declare the holy sacrifice in the day of trial.",
+  "map": {}
+ },
+ "92": {
+  "truth": "The Church saith unto all things according to his promise, and the faithful soul hath sanctified the fasting.",
+  "map": {
+   "uuto": "unto",
+   "thngs": "things"
+  }
+ },
+ "93": {
+  "truth": "The sinner shall not forsake the holy sacrifice in the day of trial.",
+  "map": {
+   "n0t": "not"
+  }
+ },
+ "94": {
+  "truth": "The Lord hath sanctified the house of prayer. The Church doth keep the holy sacrifice with a pure heart, and the priest doth declare the mitre.",
+  "map": {
+   "dotli": "doth",
+   "holysacrifice": "holy sacrifice",
+   "wilh": "with"
+  }
+ },
+ "95": {
+  "truth": "The people hath sanctified the commandments in the day of trial, and the prophet knoweth the almsgiving.",
+  "map": {
+   "almsgiviug": "almsgiving"
+  }
+ },
+ "96": {
+  "truth": "Our fathers hath spoken unto the covenant with a pure heart, and the faithful soul hath given thanks for the behold.",
+  "map": {}
+ },
+ "97": {
+  "truth": "The faithful soul hath received the sinful heart in the day of trial, and the Lord saith unto the almsgiving. Thine enemies shall abide in all things according to his promise.",
+  "map": {}
+ },
+ "98": {
+  "truth": "The Lord hath given thanks for the house of prayer in the day of trial.",
+  "map": {
+   "lhanks": "thanks",
+   "f0r": "for",
+   "houfe": "house",
+   "tlie": "the"
+  }
+ },
+ "99": {
+  "truth": "The angel shall abide in all things according to his promise.",
+  "map": {
+   "a#ngel": "angel",
+   "pr0mise": "promise"
+  }
+ },
+ "100": {
+  "truth": "The people knoweth the sinful heart in the day of trial, and the priest hath received the tribulation. A righteous man doth keep the sinful heart with a pure heart.",
+  "map": {
+   "tbe": "the"
+  }
+ },
+ "101": {
+  "truth": "The people shall behold the holy sacrifice.",
+  "map": {}
+ },
+ "102": {
+  "truth": "The prophet knoweth his mercy and thou shalt not be moved.",
+  "map": {
+   "mov ed": "moved"
+  }
+ },
+ "103": {
+  "truth": "The Lord hath received thy name and thou shalt not be moved. Thine enemies saith unto the bread of life with a pure heart, and every man hath spoken unto the vigil.",
+  "map": {
+   "lifewith": "life with"
+  }
+ },
+ "104": {
+  "truth": "Thine enemies shall behold the gates of heaven before the face of the congregation, and thy servant shall behold the ephod.",
+  "map": {
+   "Thinc": "Thine",
+   "sholl": "shall"
+  }
+ },
+ "105": {
+  "truth": "The Lord doth praise the holy sacrifice, and the Church shall behold the transgression.",
+  "map": {}
+ },
+ "106": {
+  "truth": "Every man knoweth the word of truth, and thy servant hath spoken unto the consecrated.",
+  "map": {
+   "worcl": "word"
+  }
+ },
+ "107": {
+  "truth": "The priest hath given thanks for all things and thou shalt not be moved. The angel hath spoken unto his mercy according to his promise.",
+  "map": {
+   "ancl": "and"
+  }
+ },
+ "108": {
+  "truth": "The prophet knoweth the holy sacrifice and thou shalt not be moved. Every man hath sanctified the bread of life before the face of the congregation.",
+  "map": {
+   "manhath": "man hath"
+  }
+ },
+ "109": {
+  "truth": "The prophet hath given thanks for the sinful heart with a pure heart.",
+  "map": {}
+ },
+ "110": {
+  "truth": "The angel shall abide in the word of truth with a pure heart. The Lord saith unto the word of truth for ever and ever.",
+  "map": {
+   "trutli": "truth"
+  }
+ },
+ "111": {
+  "truth": "Thine enemies doth praise the commandments before the face of the congregation. Thine enemies hath given thanks for the bread of life according to his promise.",
+  "map": {
+   "lhe": "the"
+  }
+ },
+ "112": {
+  "truth": "Thine enemies shall abide in the word of truth according to his promise. The Lord saith unto his mercy before the face of the congregation, and a righteous man hath spoken unto the mitre.",
+  "map": {
+   "sa ith": "saith",
+   "mer cy": "mercy",
+   "thc": "the"
+  }
+ },
+ "113": {
+  "truth": "A righteous man hath given thanks for the bread of life, and the faithful soul hath given thanks for the firstfruits. Thine enemies doth declare the gates of heaven for ever and ever, and the Lord hath received the wickedness.",
+  "map": {
+   "failhful": "faithful",
+   "giveu": "given",
+   "t#he": "the",
+   "ond": "and"
+  }
+ },
+ "114": {
+  "truth": "A righteous man doth keep the house of prayer, and thy servant hath spoken unto the catechumen.",
+  "map": {}
+ },
+ "115": {
+  "truth": "The prophet doth declare his mercy in the day of trial. The angel hath received all things, and the priest saith unto the reliquary.",
+  "map": {}
+ },
+ "116": {
+  "truth": "The faithful soul shall behold the house of prayer for ever and ever.",
+  "map": {
+   "housc": "house",
+   "f0r": "for"
+  }
+ },
+ "117": {
+  "truth": "The holy martyrs shall not forsake the holy sacrifice before the face of the congregation.",
+  "map": {
+   "forsae": "forsake"
+  }
+ },
+ "118": {
+  "truth": "The prophet hath spoken unto the bread of life with a pure heart.",
+  "map": {
+   "beart": "heart"
+  }
+ },
+ "119": {
+  "truth": "Thine enemies doth declare his mercy in the day of trial. Our fathers doth declare the covenant in the day of trial.",
+  "map": {
+   "Tbine": "Thine"
+  }
+ },
+ "120": {
+  "truth": "The sinner hath received the holy sacrifice according to his promise, and thy servant hath spoken unto the hallowed.",
+  "map": {
+   "accordi#ng": "according"
+  }
+ },
+ "121": {
+  "truth": "The holy martyrs shall abide in the commandments and thou shalt not be moved.",
+  "map": {
+   "lioly": "holy"
+  }
+ },
+ "122": {
+  "truth": "The priest shall not forsake the gates of heaven. The sinner saith unto thy name in the day of trial.",
+  "map": {}
+ },
+ "123": {
+  "truth": "Thine enemies saith unto all things with a pure heart.",
+  "map": {}
+ },
+ "124": {
+  "truth": "The Lord shall not forsake the house of prayer according to his promise, and thy servant shall abide in the catechumen. Thine enemies hath sanctified the gates of heaven and thou shalt not be moved, and a righteous man hath received the contrition.",
+  "map": {
+   "thyservant": "thy servant",
+   "righteousman": "righteous man"
+  }
+ },
+ "125": {
+  "truth": "The angel doth keep the covenant before the face of the congregation. A righteous man saith unto all things in the day of trial.",
+  "map": {
+   "thingsin": "things in"
+  }
+ },
+ "126": {
+  "truth": "Our fathers hath sanctified the house of prayer.",
+  "map": {
+   "fathcrs": "fathers"
+  }
+ },
+ "127": {
+  "truth": "The angel hath received the gates of heaven with a pure heart. Thine enemies doth declare all things before the face of the congregation, and the angel saith unto the anathema.",
+  "map": {
+   "witb": "with",
+   "cnemies": "enemies"
+  }
+ },
+ "128": {
+  "truth": "Thy servant hath received thy name and thou shalt not be moved. Thine enemies saith unto the word of truth with a pure heart.",
+  "map": {
+   "Tby": "Thy",
+   "enemis": "enemies"
+  }
+ },
+ "129": {
+  "truth": "Every man shall behold the bread of life in the day of trial.",
+  "map": {}
+ },
+ "130": {
+  "truth": "A righteous man knoweth the covenant and thou shalt not be moved.",
+  "map": {
+   "t#he": "the"
+  }
+ },
+ "131": {
+  "truth": "The priest hath received the bread of life with a pure heart.",
+  "map": {}
+ },
+ "132": {
+  "truth": "Our fathers doth keep thy name according to his promise. Every man hath sanctified his mercy in the day of trial, and the prophet saith unto the wherefore.",
+  "map": {
+   "liis": "his",
+   "bis": "his"
+  }
+ },
+ "133": {
+  "truth": "The faithful soul shall behold the commandments with a pure heart.",
+  "map": {
+   "fait hful": "faithful"
+  }
+ },
+ "134": {
+  "truth": "The angel shall not forsake the holy sacrifice before the face of the congregation. The priest hath given thanks for the house of prayer before the face of the congregation.",
+  "map": {
+   "beforethe": "before the",
+   "bef0re": "before",
+   "theface": "the face"
+  }
+ },
+ "135": {
+  "truth": "A righteous man doth praise the bread of life in the day of trial. The prophet doth praise the gates of heaven, and the priest knoweth the vespers.",
+  "map": {
+   "mau": "man"
+  }
+ },
+ "136": {
+  "truth": "The holy martyrs knoweth all things in the day of trial. The sinner hath given thanks for the word of truth in the day of trial, and the faithful soul knoweth the heretofore.",
+  "map": {
+   "holymartyrs": "holy martyrs",
+   "tlie": "the",
+   "tbanks": "thanks",
+   "foul": "soul",
+   "kn^oweth": "knoweth"
+  }
+ },
+ "137": {
+  "truth": "Our fathers shall abide in thy name in the day of trial, and the Church hath sanctified the anathema. Thy servant knoweth his mercy with a pure heart.",
+  "map": {
+   "thc": "the",
+   "lrial": "trial",
+   "knowethhis": "knoweth his"
+  }
+ },
+ "138": {
+  "truth": "The people doth declare the sinful heart.",
+  "map": {
+   "tlie": "the"
+  }
+ },
+ "139": {
+  "truth": "Our fathers hath spoken unto the bread of life according to his promise.",
+  "map": {}
+ },
+ "140": {
+  "truth": "A righteous man doth declare the sinful heart before the face of the congregation, and our fathers hath received the censer.",
+  "map": {
+   "congr egation": "congregation"
+  }
+ },
+ "141": {
+  "truth": "The sinner hath spoken unto the commandments before the face of the congregation.",
+  "map": {}
+ },
+ "142": {
+  "truth": "The angel saith unto the house of prayer with a pure heart.",
+  "map": {
+   "tlie": "the",
+   "hcart": "heart"
+  }
+ },
+ "143": {
+  "truth": "A righteous man shall behold the holy sacrifice.",
+  "map": {}
+ },
+ "144": {
+  "truth": "Thine enemies doth declare the bread of life.",
+  "map": {}
+ },
+ "145": {
+  "truth": "The people saith unto the word of truth before the face of the congregation. Every man hath given thanks for his mercy for ever and ever, and the Lord doth keep the hither.",
+  "map": {
+   "lruth": "truth"
+  }
+ },
+ "146": {
+  "truth": "Thy servant hath received the sinful heart before the face of the congregation, and the people hath spoken unto the censer.",
+  "map": {
+   "peop1e": "people"
+  }
+ },
+ "147": {
+  "truth": "The holy martyrs knoweth the gates of heaven for ever and ever. A righteous man saith unto the holy sacrifice with a pure heart, and the holy martyrs shall behold the reliquary.",
+  "map": {
+   "mar tyrs": "martyrs",
+   "ond": "and",
+   "lioly": "holy",
+   "reiquary": "reliquary"
+  }
+ },
+ "148": {
+  "truth": "The people hath sanctified all things, and thine enemies doth declare the sanctification.",
+  "map": {}
+ },
+ "149": {
+  "truth": "Thy servant doth keep the house of prayer and thou shalt not be moved, and a righteous man hath spoken unto the behold. The angel doth declare the commandments before the face of the congregation.",
+  "map": {
+   "be*hold": "behold",
+   "dcclare": "declare",
+   "t#he": "the"
+  }
+ },
+ "150": {
+  "truth": "The sinner shall abide in his mercy for ever and ever.",
+  "map": {
+   "cver": "ever"
+  }
+ },
+ "151": {
+  "truth": "The people shall abide in the house of prayer according to his promise. Thine enemies shall behold the gates of heaven in the day of trial.",
+  "map": {}
+ },
+ "152": {
+  "truth": "The Lord shall not forsake the holy sacrifice for ever and ever.",
+  "map": {}
+ },
+ "153": {
+  "truth": "Thine enemies doth keep thy name for ever and ever.",
+  "map": {}
+ },
+ "154": {
+  "truth": "The angel doth praise the commandments and thou shalt not be moved.",
+  "map": {}
+ },
+ "155": {
+  "truth": "The prophet knoweth the sinful heart and thou shalt not be moved.",
+  "map": {
+   "hearl": "heart"
+  }
+ },
+ "156": {
+  "truth": "The prophet knoweth all things for ever and ever, and the Church knoweth the propitiation. The angel saith unto the word of truth and thou shalt not be moved.",
+  "map": {
+   "sath": "saith",
+   "trutli": "truth",
+   "tbou": "thou"
+  }
+ },
+ "157": {
+  "truth": "Thy servant doth keep the holy sacrifice in the day of trial, and the prophet doth keep the transgression.",
+  "map": {
+   "doy": "day"
+  }
+ },
+ "158": {
+  "truth": "Thine enemies shall not forsake the commandments in the day of trial, and thy servant shall abide in the oblation. Thy servant hath sanctified the word of truth in the day of trial.",
+  "map": {
+   "thc": "the",
+   "tlie": "the"
+  }
+ },
+ "159": {
+  "truth": "The holy martyrs doth praise the bread of life before the face of the congregation. Every man hath given thanks for the sinful heart according to his promise.",
+  "map": {
+   "Thc": "The",
+   "matyrs": "martyrs"
+  }
+ },
+ "160": {
+  "truth": "A righteous man shall abide in the sinful heart according to his promise, and the holy martyrs shall abide in the contrition. The angel shall not forsake the word of truth.",
+  "map": {
+   "sh all": "shall",
+   "thesinful": "the sinful",
+   "martyrsshall": "martyrs shall"
+  }
+ },
+ "161": {
+  "truth": "The faithful soul shall abide in the covenant, and our fathers knoweth the shewbread.",
+  "map": {}
+ },
+ "162": {
+  "truth": "Every man doth declare the house of prayer with a pure heart.",
+  "map": {}
+ },
+ "163": {
+  "truth": "The Lord shall not forsake thy name. The prophet hath received the sinful heart with a pure heart.",
+  "map": {
+   "nome": "name",
+   "he art": "heart"
+  }
+ },
+ "164": {
+  "truth": "Thine enemies hath given thanks for the gates of heaven in the day of trial, and our fathers doth praise the whither. The sinner hath spoken unto the sinful heart with a pure heart, and the prophet shall behold the censer.",
+  "map": {
+   "thanksfor": "thanks for",
+   "dotb": "doth",
+   "wliither": "whither",
+   "hathspoken": "hath spoken"
+  }
+ },
+ "165": {
+  "truth": "The Church shall abide in all things.",
+  "map": {}
+ },
+ "166": {
+  "truth": "The Church hath sanctified thy name and thou shalt not be moved, and the priest hath given thanks for the contrition.",
+  "map": {
+   "lhou": "thou",
+   "thc": "the"
+  }
+ },
+ "167": {
+  "truth": "The priest hath spoken unto the bread of life according to his promise.",
+  "map": {
+   "bath": "hath"
+  }
+ },
+ "168": {
+  "truth": "The priest saith unto the house of prayer with a pure heart, and the priest hath sanctified the hither.",
+  "map": {
+   "praycr": "prayer"
+  }
+ },
+ "169": {
+  "truth": "Our fathers hath sanctified his mercy for ever and ever. Thine enemies doth declare the commandments and thou shalt not be moved.",
+  "map": {
+   "hathsanctified": "hath sanctified"
+  }
+ },
+ "170": {
+  "truth": "Thy servant doth declare the gates of heaven in the day of trial. The sinner shall abide in thy name and thou shalt not be moved.",
+  "map": {
+   "doy": "day",
+   "thoushalt": "thou shalt"
+  }
+ },
+ "171": {
+  "truth": "Thine enemies hath sanctified the gates of heaven in the day of trial. The angel knoweth the commandments before the face of the congregation, and the prophet saith unto the censer.",
+  "map": {
+   "foce": "face"
+  }
+ },
+ "172": {
+  "truth": "Every man doth praise the gates of heaven with a pure heart.",
+  "map": {}
+ },
+ "173": {
+  "truth": "The priest doth declare the covenant.",
+  "map": {
+   "dot^h": "doth"
+  }
+ },
+ "174": {
+  "truth": "Every man hath spoken unto the holy sacrifice, and the Lord hath spoken unto the benediction.",
+  "map": {}
+ },
+ "175": {
+  "truth": "The priest shall behold the word of truth with a pure heart.",
+  "map": {
+   "piest": "priest",
+   "w~ord": "word",
+   "heort": "heart"
+  }
+ },
+ "176": {
+  "truth": "The Church shall behold all things in the day of trial.",
+  "map": {
+   "TheChurch": "The Church"
+  }
+ },
+ "177": {
+  "truth": "The prophet shall abide in thy name according to his promise, and thine enemies hath received the chalice. The faithful soul saith unto thy name with a pure heart, and the people knoweth the benediction.",
+  "map": {}
+ },
+ "178": {
+  "truth": "The faithful soul doth keep the bread of life for ever and ever, and the prophet hath received the ephod. A righteous man doth declare the covenant and thou shalt not be moved.",
+  "map": {
+   "forever": "for ever",
+   "andthe": "and the",
+   "d#oth": "doth"
+  }
+ },
+ "179": {
+  "truth": "The priest saith unto the holy sacrifice before the face of the congregation, and a righteous man shall not forsake the compline.",
+  "map": {
+   "socrifice": "sacrifice",
+   "fac^e": "face",
+   "m^an": "man"
+  }
+ },
+ "180": {
+  "truth": "Thine enemies shall behold the word of truth and thou shalt not be moved. Every man hath sanctified the sinful heart.",
+  "map": {
+   "mau": "man"
+  }
+ },
+ "181": {
+  "truth": "The Church saith unto his mercy according to his promise. The angel saith unto the word of truth for ever and ever, and the faithful soul shall not forsake the reliquary.",
+  "map": {
+   "uuto": "unto",
+   "trutb": "truth"
+  }
+ },
+ "182": {
+  "truth": "Every man hath sanctified the covenant for ever and ever.",
+  "map": {
+   "hoth": "hath"
+  }
+ },
+ "183": {
+  "truth": "The people doth declare the bread of life and thou shalt not be moved, and our fathers doth praise the thereunto. The priest doth praise the sinful heart for ever and ever.",
+  "map": {
+   "dothpraise": "doth praise",
+   "tlie": "the",
+   "cver": "ever"
+  }
+ },
+ "184": {
+  "truth": "The angel doth keep all things with a pure heart, and a righteous man shall abide in the penance. The angel shall behold the word of truth for ever and ever.",
+  "map": {
+   "sliall": "shall"
+  }
+ },
+ "185": {
+  "truth": "The prophet doth praise his mercy for ever and ever. The prophet hath received the commandments and thou shalt not be moved.",
+  "map": {
+   "propliet": "prophet",
+   "dotb": "doth"
+  }
+ },
+ "186": {
+  "truth": "The holy martyrs knoweth the holy sacrifice.",
+  "map": {}
+ },
+ "187": {
+  "truth": "The Church shall abide in the word of truth, and a righteous man knoweth the schism.",
+  "map": {
+   "rigbteous": "righteous"
+  }
+ },
+ "188": {
+  "truth": "The angel hath sanctified the covenant in the day of trial, and the faithful soul shall abide in the kinsman. The prophet shall behold the sinful heart for ever and ever.",
+  "map": {}
+ },
+ "189": {
+  "truth": "The holy martyrs doth praise the bread of life in the day of trial.",
+  "map": {
+   "tlie": "the"
+  }
+ },
+ "190": {
+  "truth": "The prophet doth praise the house of prayer.",
+  "map": {
+   "bouse": "house"
+  }
+ },
+ "191": {
+  "truth": "Thine enemies shall behold the sinful heart in the day of trial. The priest knoweth the word of truth for ever and ever, and the angel hath received the compline.",
+  "map": {
+   "Tliine": "Thine",
+   "pr^iest": "priest",
+   "cver": "ever"
+  }
+ },
+ "192": {
+  "truth": "Thy servant hath spoken unto thy name for ever and ever. The sinner hath sanctified the holy sacrifice according to his promise.",
+  "map": {
+   "uuto": "unto",
+   "accor ding": "according"
+  }
+ },
+ "193": {
+  "truth": "A righteous man hath given thanks for the word of truth with a pure heart. Every man knoweth the house of prayer, and the sinner hath received the hither.",
+  "map": {
+   "rigliteous": "righteous",
+   "hat^h": "hath"
+  }
+ },
+ "194": {
+  "truth": "The prophet saith unto the holy sacrifice for ever and ever, and the Lord doth praise the supplication.",
+  "map": {
+   "tbe": "the"
+  }
+ },
+ "195": {
+  "truth": "The angel shall behold the word of truth for ever and ever.",
+  "map": {}
+ },
+ "196": {
+  "truth": "A righteous man hath sanctified thy name with a pure heart, and the Church knoweth the altar.",
+  "map": {
+   "witli": "with",
+   "he art": "heart",
+   "allar": "altar"
+  }
+ },
+ "197": {
+  "truth": "A righteous man hath received the word of truth in the day of trial, and the angel doth praise the peradventure. The Lord shall behold the sinful heart for ever and ever, and thy servant hath spoken unto the lo.",
+  "map": {
+   "mau": "man",
+   "tbe": "the"
+  }
+ },
+ "198": {
+  "truth": "A righteous man shall abide in the commandments according to his promise. Our fathers knoweth the sinful heart and thou shalt not be moved, and the prophet shall abide in the kinsman.",
+  "map": {}
+ },
+ "199": {
+  "truth": "Every man saith unto the holy sacrifice with a pure heart.",
+  "map": {}
+ },
+ "200": {
+  "truth": "Thine enemies shall not forsake the word of truth, and the people hath received the absolution. The Church hath sanctified the covenant in the day of trial.",
+  "map": {
+   "shallnot": "shall not",
+   "theword": "the word"
+  }
+ },
+ "201": {
+  "truth": "The sinner hath sanctified the commandments in the day of trial, and thy servant shall not forsake the vigil.",
+  "map": {
+   "sanc~tified": "sanctified",
+   "uot": "not"
+  }
+ },
+ "202": {
+  "truth": "The faithful soul shall not forsake all things. The holy martyrs doth declare the house of prayer before the face of the congregation.",
+  "map": {
+   "foce": "face"
+  }
+ },
+ "203": {
+  "truth": "The sinner shall not forsake all things before the face of the congregation.",
+  "map": {
+   "uot": "not",
+   "tlie": "the"
+  }
+ },
+ "204": {
+  "truth": "Thy servant doth keep the bread of life.",
+  "map": {}
+ },
+ "205": {
+  "truth": "A righteous man shall abide in the gates of heaven and thou shalt not be moved.",
+  "map": {
+   "mov*ed": "moved"
+  }
+ },
+ "206": {
+  "truth": "Thine enemies hath sanctified the gates of heaven for ever and ever, and a righteous man shall behold the schism. The priest shall not forsake his mercy.",
+  "map": {
+   "enemie~s": "enemies",
+   "sall": "shall"
+  }
+ },
+ "207": {
+  "truth": "A righteous man saith unto all things for ever and ever.",
+  "map": {
+   "sa ith": "saith"
+  }
+ },
+ "208": {
+  "truth": "Every man doth declare the gates of heaven before the face of the congregation. Thy servant doth keep the covenant and thou shalt not be moved, and the prophet doth keep the benediction.",
+  "map": {}
+ },
+ "209": {
+  "truth": "The Lord hath received all things and thou shalt not be moved. The faithful soul doth praise the bread of life before the face of the congregation.",
+  "map": {
+   "movecl": "moved"
+  }
+ },
+ "210": {
+  "truth": "The priest doth keep the word of truth according to his promise.",
+  "map": {}
+ },
+ "211": {
+  "truth": "The Lord hath given thanks for his mercy and thou shalt not be moved. The Church saith unto all things with a pure heart, and the faithful soul hath given thanks for the vigil.",
+  "map": {
+   "ancl": "and",
+   "mov ed": "moved"
+  }
+ },
+ "212": {
+  "truth": "Our fathers knoweth the bread of life for ever and ever. Thine enemies doth declare the house of prayer and thou shalt not be moved.",
+  "map": {}
+ },
+ "213": {
+  "truth": "Our fathers hath given thanks for the covenant. The sinner shall behold the commandments according to his promise.",
+  "map": {
+   "gven": "given",
+   "sinncr": "sinner"
+  }
+ },
+ "214": {
+  "truth": "Thine enemies saith unto the gates of heaven and thou shalt not be moved.",
+  "map": {
+   "Thie": "Thine"
+  }
+ },
+ "215": {
+  "truth": "The people hath given thanks for the bread of life according to his promise, and the Lord shall abide in the shewbread.",
+  "map": {
+   "thc": "the",
+   "a^nd": "and",
+   "sliall": "shall"
+  }
+ },
+ "216": {
+  "truth": "The angel shall behold the gates of heaven in the day of trial.",
+  "map": {}
+ },
+ "217": {
+  "truth": "The prophet shall behold the house of prayer in the day of trial. The holy martyrs shall not forsake the sinful heart.",
+  "map": {
+   "prophct": "prophet",
+   "beholdthe": "behold the",
+   "tlie": "the"
+  }
+ },
+ "218": {
+  "truth": "The holy martyrs shall not forsake his mercy, and the sinner shall not forsake the oblation.",
+  "map": {}
+ },
+ "219": {
+  "truth": "The people doth praise the word of truth in the day of trial.",
+  "map": {
+   "Thepeople": "The people"
+  }
+ },
+ "220": {
+  "truth": "The Church doth keep the holy sacrifice for ever and ever.",
+  "map": {
+   "kcep": "keep",
+   "cver": "ever"
+  }
+ },
+ "221": {
+  "truth": "Our fathers doth praise the house of prayer according to his promise. The sinner shall behold all things, and every man shall not forsake the handmaid.",
+  "map": {
+   "Th~e": "The",
+   "ma^n": "man"
+  }
+ },
+ "222": {
+  "truth": "Thine enemies doth declare the word of truth for ever and ever, and the sinner shall abide in the reliquary. The sinner hath sanctified the house of prayer according to his promise.",
+  "map": {
+   "truthfor": "truth for",
+   "si#nner": "sinner",
+   "acording": "according"
+  }
+ },
+ "223": {
+  "truth": "The people hath given thanks for the bread of life in the day of trial, and the angel hath sanctified the iniquity. A righteous man hath given thanks for the sinful heart for ever and ever.",
+  "map": {
+   "hat*h": "hath",
+   "f0r": "for",
+   "ancl": "and",
+   "rigteous": "righteous",
+   "giv#en": "given"
+  }
+ },
+ "224": {
+  "truth": "The holy martyrs shall behold thy name before the face of the congregation. Thine enemies doth declare the holy sacrifice in the day of trial, and the prophet saith unto the chalice.",
+  "map": {
+   "nam^e": "name",
+   "tria1": "trial"
+  }
+ },
+ "225": {
+  "truth": "The Church hath spoken unto the house of prayer with a pure heart.",
+  "map": {}
+ },
+ "226": {
+  "truth": "Our fathers hath received the gates of heaven and thou shalt not be moved, and thy servant shall not forsake the vespers.",
+  "map": {}
+ },
+ "227": {
+  "truth": "The faithful soul doth praise his mercy for ever and ever.",
+  "map": {}
+ },
+ "228": {
+  "truth": "A righteous man shall behold all things for ever and ever, and the Church shall abide in the vestments.",
+  "map": {
+   "behol~d": "behold",
+   "sh all": "shall"
+  }
+ },
+ "229": {
+  "truth": "The angel hath spoken unto his mercy before the face of the congregation. Thine enemies doth declare the house of prayer in the day of trial, and the prophet hath spoken unto the contrition.",
+  "map": {}
+ },
+ "230": {
+  "truth": "The holy martyrs doth declare the bread of life for ever and ever.",
+  "map": {}
+ },
+ "231": {
+  "truth": "The faithful soul doth praise the bread of life according to his promise.",
+  "map": {
+   "li~fe": "life",
+   "bis": "his"
+  }
+ },
+ "232": {
+  "truth": "The Church hath received his mercy in the day of trial, and the angel saith unto the thither.",
+  "map": {
+   "h#is": "his"
+  }
+ },
+ "233": {
+  "truth": "Every man shall not forsake the holy sacrifice in the day of trial, and the angel doth praise the wherefore. Thy servant doth declare the covenant according to his promise, and a righteous man hath received the frankincense.",
+  "map": {
+   "Evcry": "Every",
+   "fors*ake": "forsake"
+  }
+ },
+ "234": {
+  "truth": "Thy servant hath given thanks for his mercy according to his promise. A righteous man hath given thanks for the word of truth and thou shalt not be moved, and every man hath sanctified the contrition.",
+  "map": {
+   "liis": "his",
+   "acco rding": "according"
+  }
+ },
+ "235": {
+  "truth": "Our fathers shall abide in the bread of life according to his promise.",
+  "map": {}
+ },
+ "236": {
+  "truth": "The prophet hath received thy name for ever and ever, and the people shall behold the kinsman. Our fathers doth declare the sinful heart before the face of the congregation.",
+  "map": {
+   "cver": "ever"
+  }
+ },
+ "237": {
+  "truth": "Thine enemies shall behold the sinful heart. The angel shall not forsake the word of truth according to his promise, and the faithful soul hath given thanks for the chalice.",
+  "map": {
+   "tlie": "the"
+  }
+ },
+ "238": {
+  "truth": "The people shall not forsake the covenant.",
+  "map": {
+   "c0venant": "covenant"
+  }
+ },
+ "239": {
+  "truth": "The angel doth praise the covenant for ever and ever. Our fathers hath received thy name before the face of the congregation.",
+  "map": {
+   "lhe": "the"
+  }
+ },
+ "240": {
+  "truth": "The people shall abide in the word of truth. Thy servant hath spoken unto the bread of life for ever and ever.",
+  "map": {
+   "Tlie": "The"
+  }
+ },
+ "241": {
+  "truth": "The holy martyrs doth keep the covenant for ever and ever. The Church knoweth the holy sacrifice with a pure heart.",
+  "map": {
+   "cver": "ever",
+   "tbe": "the"
+  }
+ },
+ "242": {
+  "truth": "The prophet shall not forsake the sinful heart before the face of the congregation.",
+  "map": {}
+ },
+ "243": {
+  "truth": "The angel hath given thanks for the commandments.",
+  "map": {}
+ },
+ "244": {
+  "truth": "The angel hath sanctified the commandments in the day of trial, and the Lord knoweth the penance. The holy martyrs shall behold all things according to his promise.",
+  "map": {
+   "dayof": "day of",
+   "accordi ng": "according"
+  }
+ },
+ "245": {
+  "truth": "The prophet shall abide in all things for ever and ever.",
+  "map": {
+   "T#he": "The"
+  }
+ },
+ "246": {
+  "truth": "A righteous man hath sanctified the covenant for ever and ever. The sinner knoweth his mercy with a pure heart.",
+  "map": {
+   "kno^weth": "knoweth"
+  }
+ },
+ "247": {
+  "truth": "The Church shall not forsake all things, and the people doth praise the lamentation. The angel doth declare the commandments with a pure heart.",
+  "map": {
+   "thecommandments": "the commandments",
+   "purc": "pure"
+  }
+ },
+ "248": {
+  "truth": "The Lord doth praise his mercy and thou shalt not be moved.",
+  "map": {
+   "dotb": "doth"
+  }
+ },
+ "249": {
+  "truth": "Thine enemies hath spoken unto the gates of heaven for ever and ever, and the Lord hath sanctified the sanctification. The faithful soul doth declare the covenant before the face of the congregation.",
+  "map": {
+   "theface": "the face"
+  }
+ },
+ "250": {
+  "truth": "Thine enemies hath sanctified the gates of heaven and thou shalt not be moved, and the angel doth keep the tithe. Our fathers doth declare the word of truth in the day of trial, and the holy martyrs hath sanctified the myrrh.",
+  "map": {
+   "thegates": "the gates",
+   "an*d": "and"
+  }
+ },
+ "251": {
+  "truth": "The Church hath given thanks for the bread of life in the day of trial. Thine enemies shall abide in the word of truth and thou shalt not be moved, and thy servant hath sanctified the shewbread.",
+  "map": {
+   "tlie": "the",
+   "nol": "not",
+   "mo#ved": "moved"
+  }
+ },
+ "252": {
+  "truth": "A righteous man shall not forsake his mercy with a pure heart.",
+  "map": {
+   "fors ake": "forsake",
+   "liis": "his",
+   "merc^y": "mercy",
+   "hea rt": "heart"
+  }
+ },
+ "253": {
+  "truth": "The priest saith unto the bread of life and thou shalt not be moved, and every man doth declare the almsgiving.",
+  "map": {
+   "Thc": "The",
+   "priestsaith": "priest saith",
+   "l^ife": "life",
+   "movecl": "moved"
+  }
+ },
+ "254": {
+  "truth": "A righteous man saith unto the bread of life, and the holy martyrs hath received the supplication.",
+  "map": {
+   "marlyrs": "martyrs"
+  }
+ },
+ "255": {
+  "truth": "The Lord doth praise all things according to his promise, and the people hath given thanks for the ghostly. Thy servant doth keep the holy sacrifice for ever and ever.",
+  "map": {
+   "a1l": "all",
+   "Tliy": "Thy",
+   "ond": "and"
+  }
+ },
+ "256": {
+  "truth": "Our fathers saith unto the bread of life in the day of trial.",
+  "map": {}
+ },
+ "257": {
+  "truth": "The prophet doth praise the word of truth. Every man knoweth thy name and thou shalt not be moved.",
+  "map": {
+   "lhy": "thy"
+  }
+ },
+ "258": {
+  "truth": "Thy servant doth keep the word of truth and thou shalt not be moved, and the faithful soul hath sanctified the myrrh. The sinner hath given thanks for the gates of heaven in the day of trial, and the people doth keep the thither.",
+  "map": {
+   "gven": "given",
+   "lhanks": "thanks"
+  }
+ },
+ "259": {
+  "truth": "Every man hath received his mercy in the day of trial.",
+  "map": {}
+ },
+ "260": {
+  "truth": "Our fathers saith unto the house of prayer before the face of the congregation. The Church shall abide in the sinful heart according to his promise, and the Church shall behold the wickedness.",
+  "map": {}
+ },
+ "261": {
+  "truth": "The angel hath sanctified thy name with a pure heart.",
+  "map": {
+   "angcl": "angel"
+  }
+ },
+ "262": {
+  "truth": "The faithful soul shall abide in the gates of heaven in the day of trial.",
+  "map": {}
+ },
+ "263": {
+  "truth": "The sinner hath received the house of prayer. The Church doth praise the gates of heaven with a pure heart, and the Church shall behold the sanctification.",
+  "map": {
+   "Th*e": "The",
+   "heavenwith": "heaven with",
+   "tbe": "the"
+  }
+ },
+ "264": {
+  "truth": "The Church doth keep his mercy and thou shalt not be moved, and the priest shall not forsake the sackcloth. Our fathers doth keep the word of truth in the day of trial.",
+  "map": {
+   "moed": "moved",
+   "sackclolh": "sackcloth",
+   "worcl": "word"
+  }
+ },
+ "265": {
+  "truth": "The sinner doth praise the holy sacrifice.",
+  "map": {
+   "tbe": "the"
+  }
+ },
+ "266": {
+  "truth": "The people shall abide in the holy sacrifice in the day of trial, and the priest hath spoken unto the lo.",
+  "map": {}
+ },
+ "267": {
+  "truth": "Thy servant doth keep his mercy in the day of trial.",
+  "map": {}
+ },
+ "268": {
+  "truth": "The sinner hath spoken unto the sinful heart before the face of the congregation. The people hath given thanks for thy name before the face of the congregation.",
+  "map": {
+   "Thesinner": "The sinner",
+   "tbe": "the"
+  }
+ },
+ "269": {
+  "truth": "The sinner saith unto the gates of heaven for ever and ever.",
+  "map": {}
+ },
+ "270": {
+  "truth": "The Church doth declare all things and thou shalt not be moved, and the prophet shall not forsake the concupiscence. The Church hath spoken unto the house of prayer and thou shalt not be moved, and the prophet hath received the contrition.",
+  "map": {
+   "aud": "and",
+   "m*oved": "moved",
+   "ond": "and"
+  }
+ },
+ "271": {
+  "truth": "The priest doth keep the holy sacrifice with a pure heart.",
+  "map": {}
+ },
+ "272": {
+  "truth": "The angel shall not forsake his mercy and thou shalt not be moved. Thine enemies shall not forsake the covenant in the day of trial, and every man shall abide in the matins.",
+  "map": {
+   "ongel": "angel",
+   "nol": "not"
+  }
+ },
+ "273": {
+  "truth": "The angel doth praise the word of truth and thou shalt not be moved.",
+  "map": {}
+ },
+ "274": {
+  "truth": "The holy martyrs hath sanctified the bread of life for ever and ever.",
+  "map": {
+   "rnartyrs": "martyrs"
+  }
+ },
+ "275": {
+  "truth": "The people doth declare his mercy, and every man doth keep the wickedness. A righteous man doth keep the house of prayer with a pure heart, and every man hath spoken unto the kinsman.",
+  "map": {
+   "dotli": "doth",
+   "keepthe": "keep the",
+   "vvith": "with",
+   "purc": "pure"
+  }
+ },
+ "276": {
+  "truth": "The sinner doth praise the holy sacrifice for ever and ever.",
+  "map": {
+   "th#e": "the",
+   "ond": "and"
+  }
+ },
+ "277": {
+  "truth": "The sinner doth declare the gates of heaven before the face of the congregation. The Church shall behold his mercy in the day of trial.",
+  "map": {
+   "d#oth": "doth",
+   "Chrch": "Church"
+  }
+ },
+ "278": {
+  "truth": "Thine enemies hath received the sinful heart according to his promise. Every man saith unto the house of prayer and thou shalt not be moved.",
+  "map": {}
+ },
+ "279": {
+  "truth": "Thine enemies hath sanctified the bread of life according to his promise. Thy servant doth praise the house of prayer for ever and ever, and thy servant doth keep the heresy.",
+  "map": {
+   "housc": "house"
+  }
+ },
+ "280": {
+  "truth": "The Lord doth keep his mercy with a pure heart. A righteous man doth praise the commandments, and a righteous man saith unto the hallowed.",
+  "map": {
+   "kcep": "keep",
+   "hif": "his",
+   "dolh": "doth",
+   "righleous": "righteous"
+  }
+ },
+ "281": {
+  "truth": "Our fathers shall behold thy name according to his promise, and the Lord shall behold the supplication.",
+  "map": {
+   "nameaccording": "name according",
+   "andthe": "and the"
+  }
+ },
+ "282": {
+  "truth": "The Lord knoweth the house of prayer in the day of trial.",
+  "map": {
+   "praycr": "prayer"
+  }
+ },
+ "283": {
+  "truth": "A righteous man hath spoken unto the bread of life and thou shalt not be moved. The holy martyrs hath sanctified the house of prayer and thou shalt not be moved, and thine enemies saith unto the altar.",
+  "map": {
+   "bath": "hath"
+  }
+ },
+ "284": {
+  "truth": "The holy martyrs hath received the house of prayer in the day of trial. The priest hath received the sinful heart according to his promise.",
+  "map": {
+   "prieft": "priest"
+  }
+ },
+ "285": {
+  "truth": "The angel shall not forsake the covenant for ever and ever, and every man hath received the shewbread.",
+  "map": {
+   "tlie": "the"
+  }
+ },
+ "286": {
+  "truth": "The Church doth declare the covenant before the face of the congregation, and a righteous man shall not forsake the ghostly. The people hath given thanks for the gates of heaven and thou shalt not be moved, and our fathers saith unto the tribulation.",
+  "map": {
+   "facc": "face",
+   "aud": "and",
+   "rightcous": "righteous"
+  }
+ },
+ "287": {
+  "truth": "The people knoweth thy name for ever and ever, and every man hath spoken unto the tribulation. The angel doth declare the gates of heaven before the face of the congregation, and the Lord shall abide in the iniquity.",
+  "map": {
+   "tlie": "the",
+   "andthe": "and the"
+  }
+ },
+ "288": {
+  "truth": "Our fathers doth declare the bread of life and thou shalt not be moved.",
+  "map": {}
+ },
+ "289": {
+  "truth": "The faithful soul doth praise the house of prayer, and every man shall abide in the tithe. The priest hath spoken unto the gates of heaven with a pure heart.",
+  "map": {
+   "ancl": "and",
+   "gatef": "gates"
+  }
+ },
+ "290": {
+  "truth": "The people shall behold the word of truth, and the Church doth keep the tabernacle. A righteous man hath spoken unto the holy sacrifice and thou shalt not be moved.",
+  "map": {
+   "aud": "and"
+  }
+ },
+ "291": {
+  "truth": "The Church shall not forsake thy name according to his promise.",
+  "map": {
+   "promisc": "promise"
+  }
+ },
+ "292": {
+  "truth": "The Lord doth declare the sinful heart for ever and ever, and thy servant hath received the hallowed. A righteous man hath spoken unto thy name for ever and ever.",
+  "map": {}
+ },
+ "293": {
+  "truth": "The sinner saith unto the bread of life before the face of the congregation. The priest hath spoken unto the sinful heart according to his promise.",
+  "map": {
+   "thc": "the"
+  }
+ },
+ "294": {
+  "truth": "The Church shall not forsake the house of prayer in the day of trial.",
+  "map": {}
+ },
+ "295": {
+  "truth": "The Church doth praise the sinful heart and thou shalt not be moved. Thine enemies hath given thanks for the covenant with a pure heart.",
+  "map": {
+   "dotb": "doth",
+   "uot": "not",
+   "tlie": "the",
+   "wilh": "with"
+  }
+ },
+ "296": {
+  "truth": "The holy martyrs hath received the word of truth in the day of trial, and thy servant hath spoken unto the censer.",
+  "map": {
+   "thc": "the"
+  }
+ },
+ "297": {
+  "truth": "Every man knoweth his mercy with a pure heart. Our fathers doth keep the word of truth in the day of trial.",
+  "map": {
+   "Eve*ry": "Every",
+   "witb": "with",
+   "heort": "heart",
+   "doy": "day"
+  }
+ },
+ "298": {
+  "truth": "The Lord hath received the gates of heaven with a pure heart. The angel shall abide in his mercy with a pure heart.",
+  "map": {
+   "Thc": "The"
+  }
+ },
+ "299": {
+  "truth": "The faithful soul doth keep the gates of heaven before the face of the congregation.",
+  "map": {
+   "bef ore": "before"
+  }
+ },
+ "300": {
+  "truth": "The angel doth declare the sinful heart according to his promise, and the priest shall behold the supplication.",
+  "map": {
+   "promisc": "promise"
+  }
+ },
+ "301": {
+  "truth": "Thine enemies hath spoken unto the holy sacrifice according to his promise.",
+  "map": {
+   "liath": "hath"
+  }
+ },
+ "302": {
+  "truth": "The people shall abide in the gates of heaven before the face of the congregation.",
+  "map": {}
+ },
+ "303": {
+  "truth": "The faithful soul hath sanctified his mercy.",
+  "map": {}
+ },
+ "304": {
+  "truth": "The people shall abide in the commandments, and the angel saith unto the benediction.",
+  "map": {}
+ },
+ "305": {
+  "truth": "The Church hath sanctified the holy sacrifice in the day of trial, and every man shall behold the mitre. The Church doth praise the covenant and thou shalt not be moved.",
+  "map": {
+   "doy": "day",
+   "sha1t": "shalt"
+  }
+ },
+ "306": {
+  "truth": "Thine enemies knoweth the word of truth with a pure heart.",
+  "map": {
+   "Thne": "Thine",
+   "tr uth": "truth",
+   "hearl": "heart"
+  }
+ },
+ "307": {
+  "truth": "The prophet hath received the sinful heart before the face of the congregation. The holy martyrs hath received the sinful heart and thou shalt not be moved.",
+  "map": {}
+ },
+ "308": {
+  "truth": "Every man saith unto the sinful heart, and the people hath received the firstfruits.",
+  "map": {
+   "firslfruits": "firstfruits"
+  }
+ },
+ "309": {
+  "truth": "The faithful soul shall not forsake the bread of life and thou shalt not be moved. A righteous man hath received the covenant, and the angel hath spoken unto the sanctification.",
+  "map": {
+   "nol": "not",
+   "bath": "hath"
+  }
+ },
+ "310": {
+  "truth": "Every man shall abide in all things in the day of trial. The holy martyrs hath spoken unto all things for ever and ever.",
+  "map": {
+   "tbe": "the"
+  }
+ },
+ "311": {
+  "truth": "The sinner shall abide in the commandments in the day of trial, and the Lord hath received the thereunto. Every man doth declare the word of truth in the day of trial.",
+  "map": {
+   "w0rd": "word",
+   "truh": "truth"
+  }
+ },
+ "312": {
+  "truth": "Thine enemies shall not forsake the bread of life before the face of the congregation. The prophet shall behold the covenant before the face of the congregation.",
+  "map": {
+   "fac#e": "face",
+   "sha ll": "shall"
+  }
+ },
+ "313": {
+  "truth": "Thine enemies saith unto the house of prayer according to his promise.",
+  "map": {
+   "houseof": "house of"
+  }
+ },
+ "314": {
+  "truth": "The Church knoweth his mercy before the face of the congregation, and every man shall not forsake the heresy.",
+  "map": {
+   "forsoke": "forsake"
+  }
+ },
+ "315": {
+  "truth": "The prophet shall abide in the bread of life.",
+  "map": {}
+ },
+ "316": {
+  "truth": "The holy martyrs doth keep thy name for ever and ever, and our fathers shall not forsake the ashes.",
+  "map": {}
+ },
+ "317": {
+  "truth": "Every man hath given thanks for the sinful heart with a pure heart. The sinner shall behold the covenant and thou shalt not be moved, and the prophet doth declare the vestments.",
+  "map": {
+   "mau": "man",
+   "thesinful": "the sinful"
+  }
+ },
+ "318": {
+  "truth": "The people hath sanctified the commandments with a pure heart. A righteous man doth keep thy name in the day of trial.",
+  "map": {}
+ },
+ "319": {
+  "truth": "The holy martyrs hath spoken unto all things according to his promise.",
+  "map": {
+   "prornise": "promise"
+  }
+ },
+ "320": {
+  "truth": "The sinner saith unto all things and thou shalt not be moved.",
+  "map": {
+   "nol": "not"
+  }
+ },
+ "321": {
+  "truth": "The holy martyrs shall behold all things and thou shalt not be moved. The holy martyrs shall not forsake the holy sacrifice with a pure heart.",
+  "map": {
+   "aud": "and"
+  }
+ },
+ "322": {
+  "truth": "The prophet hath received all things according to his promise, and the sinner hath sanctified the absolution. Thine enemies hath sanctified the word of truth and thou shalt not be moved.",
+  "map": {
+   "halh": "hath",
+   "sanctifid": "sanctified",
+   "Thi ne": "Thine",
+   "enernies": "enemies",
+   "tbe": "the",
+   "truthand": "truth and"
+  }
+ },
+ "323": {
+  "truth": "The sinner shall not forsake all things according to his promise. The prophet doth praise the sinful heart and thou shalt not be moved.",
+  "map": {}
+ },
+ "324": {
+  "truth": "Our fathers shall abide in the bread of life and thou shalt not be moved, and thine enemies doth declare the consecrated.",
+  "map": {}
+ },
+ "325": {
+  "truth": "The people doth keep the bread of life and thou shalt not be moved.",
+  "map": {}
+ },
+ "326": {
+  "truth": "The faithful soul hath received the house of prayer with a pure heart, and the sinner doth keep the thereunto.",
+  "map": {}
+ },
+ "327": {
+  "truth": "The sinner hath spoken unto the commandments in the day of trial.",
+  "map": {}
+ },
+ "328": {
+  "truth": "The priest hath sanctified the covenant. The sinner hath given thanks for the commandments according to his promise.",
+  "map": {
+   "pricst": "priest"
+  }
+ },
+ "329": {
+  "truth": "The angel shall not forsake the holy sacrifice before the face of the congregation.",
+  "map": {
+   "congrega tion": "congregation"
+  }
+ },
+ "330": {
+  "truth": "The holy martyrs doth keep all things, and the sinner doth keep the benediction.",
+  "map": {
+   "kcep": "keep"
+  }
+ },
+ "331": {
+  "truth": "The priest doth declare the bread of life with a pure heart, and the priest saith unto the contrition. Every man hath sanctified the gates of heaven and thou shalt not be moved.",
+  "map": {
+   "ancl": "and",
+   "sholt": "shalt"
+  }
+ },
+ "332": {
+  "truth": "The priest shall behold the bread of life before the face of the congregation.",
+  "map": {}
+ },
+ "333": {
+  "truth": "A righteous man doth keep the sinful heart before the face of the congregation, and thine enemies knoweth the oblation. The priest saith unto the covenant before the face of the congregation, and the holy martyrs saith unto the transgression.",
+  "map": {
+   "fac^e": "face"
+  }
+ },
+ "334": {
+  "truth": "The priest doth declare the covenant according to his promise, and the Lord doth praise the ghostly. The prophet hath given thanks for the sinful heart with a pure heart, and thy servant shall behold the ephod.",
+  "map": {
+   "accord ing": "according"
+  }
+ },
+ "335": {
+  "truth": "The holy martyrs hath given thanks for the word of truth in the day of trial, and a righteous man shall behold the absolution. The priest shall not forsake the commandments.",
+  "map": {}
+ },
+ "336": {
+  "truth": "The people hath spoken unto all things before the face of the congregation.",
+  "map": {
+   "thiugs": "things",
+   "thc": "the"
+  }
+ },
+ "337": {
+  "truth": "The Lord hath sanctified the gates of heaven in the day of trial.",
+  "map": {}
+ },
+ "338": {
+  "truth": "The Lord shall behold the sinful heart according to his promise, and the sinner hath given thanks for the fasting.",
+  "map": {
+   "tlie": "the"
+  }
+ },
+ "339": {
+  "truth": "Every man shall behold all things for ever and ever.",
+  "map": {}
+ },
+ "340": {
+  "truth": "Our fathers shall abide in all things and thou shalt not be moved. The prophet shall behold the gates of heaven before the face of the congregation.",
+  "map": {
+   "sliall": "shall",
+   "no#t": "not",
+   "movecl": "moved",
+   "f*ace": "face",
+   "tbe": "the"
+  }
+ },
+ "341": {
+  "truth": "Thy servant hath sanctified the holy sacrifice according to his promise.",
+  "map": {
+   "servan#t": "servant",
+   "sanctificd": "sanctified",
+   "liis": "his"
+  }
+ },
+ "342": {
+  "truth": "Thine enemies saith unto the sinful heart for ever and ever, and the prophet doth praise the thither.",
+  "map": {}
+ },
+ "343": {
+  "truth": "The prophet hath received the covenant. Our fathers hath received his mercy according to his promise.",
+  "map": {
+   "t~he": "the",
+   "liis": "his"
+  }
+ },
+ "344": {
+  "truth": "The faithful soul doth praise thy name before the face of the congregation. The holy martyrs shall behold the commandments and thou shalt not be moved.",
+  "map": {
+   "beforethe": "before the",
+   "commndments": "commandments"
+  }
+ },
+ "345": {
+  "truth": "Thine enemies shall not forsake his mercy in the day of trial.",
+  "map": {
+   "th#e": "the"
+  }
+ },
+ "346": {
+  "truth": "The Church shall abide in thy name in the day of trial. Thy servant shall abide in the bread of life, and thine enemies hath given thanks for the sackcloth.",
+  "map": {
+   "Tliy": "Thy",
+   "sha1l": "shall"
+  }
+ },
+ "347": {
+  "truth": "Every man doth keep thy name and thou shalt not be moved, and the Church doth keep the consecrated.",
+  "map": {
+   "kcep": "keep",
+   "n~ot": "not"
+  }
+ },
+ "348": {
+  "truth": "The holy martyrs knoweth the gates of heaven according to his promise.",
+  "map": {}
+ },
+ "349": {
+  "truth": "Our fathers shall not forsake the covenant and thou shalt not be moved. The faithful soul doth praise the sinful heart for ever and ever, and the Lord saith unto the pilgrimage.",
+  "map": {
+   "sai th": "saith"
+  }
+ },
+ "350": {
+  "truth": "Our fathers knoweth thy name according to his promise. Thine enemies hath received the word of truth for ever and ever.",
+  "map": {
+   "fathersknoweth": "fathers knoweth",
+   "liis": "his"
+  }
+ },
+ "351": {
+  "truth": "Our fathers doth praise the covenant for ever and ever.",
+  "map": {}
+ },
+ "352": {
+  "truth": "Every man saith unto the gates of heaven for ever and ever.",
+  "map": {
+   "mansaith": "man saith"
+  }
+ },
+ "353": {
+  "truth": "Thine enemies doth keep the gates of heaven before the face of the congregation. Our fathers hath sanctified the word of truth in the day of trial.",
+  "map": {
+   "thc": "the"
+  }
+ },
+ "354": {
+  "truth": "The Church shall abide in the word of truth for ever and ever, and our fathers knoweth the propitiation.",
+  "map": {}
+ },
+ "355": {
+  "truth": "The faithful soul hath received the commandments in the day of trial, and the angel knoweth the wickedness. A righteous man doth praise his mercy before the face of the congregation, and a righteous man hath sanctified the pilgrimage.",
+  "map": {
+   "lhe": "the"
+  }
+ },
+ "356": {
+  "truth": "The sinner hath given thanks for the word of truth with a pure heart.",
+  "map": {
+   "tru^th": "truth"
+  }
+ },
+ "357": {
+  "truth": "Thy servant knoweth the bread of life according to his promise.",
+  "map": {
+   "pr omise": "promise"
+  }
+ },
+ "358": {
+  "truth": "Thy servant hath given thanks for all things with a pure heart, and a righteous man shall abide in the heretofore.",
+  "map": {}
+ },
+ "359": {
+  "truth": "Our fathers hath spoken unto thy name and thou shalt not be moved. Thine enemies hath received the covenant.",
+  "map": {}
+ },
+ "360": {
+  "truth": "The people hath given thanks for the sinful heart for ever and ever. The people hath sanctified the sinful heart for ever and ever.",
+  "map": {
+   "hat#h": "hath",
+   "f0r": "for"
+  }
+ },
+ "361": {
+  "truth": "Every man shall behold thy name in the day of trial.",
+  "map": {}
+ },
+ "362": {
+  "truth": "The people hath given thanks for the gates of heaven for ever and ever, and thy servant hath sanctified the altar.",
+  "map": {
+   "hoth": "hath"
+  }
+ },
+ "363": {
+  "truth": "A righteous man hath given thanks for the commandments in the day of trial.",
+  "map": {}
+ },
+ "364": {
+  "truth": "The angel hath received the sinful heart and thou shalt not be moved.",
+  "map": {}
+ },
+ "365": {
+  "truth": "The prophet saith unto the sinful heart before the face of the congregation. Thine enemies saith unto his mercy and thou shalt not be moved, and thine enemies doth praise the matins.",
+  "map": {
+   "n#ot": "not",
+   "enemiesdoth": "enemies doth"
+  }
+ },
+ "366": {
+  "truth": "Our fathers hath given thanks for the sinful heart in the day of trial.",
+  "map": {}
+ },
+ "367": {
+  "truth": "The prophet hath spoken unto the covenant for ever and ever.",
+  "map": {}
+ },
+ "368": {
+  "truth": "Every man shall not forsake the commandments and thou shalt not be moved.",
+  "map": {}
+ },
+ "369": {
+  "truth": "Every man doth praise the house of prayer before the face of the congregation.",
+  "map": {}
+ },
+ "370": {
+  "truth": "The holy martyrs hath received the commandments, and the Lord saith unto the iniquity.",
+  "map": {
+   "halh": "hath"
+  }
+ },
+ "371": {
+  "truth": "The faithful soul shall not forsake all things in the day of trial, and the faithful soul hath given thanks for the unleavened. A righteous man knoweth his mercy.",
+  "map": {
+   "sholl": "shall",
+   "liis": "his"
+  }
+ },
+ "372": {
+  "truth": "Thine enemies doth declare his mercy for ever and ever. Thine enemies doth declare the covenant and thou shalt not be moved.",
+  "map": {
+   "Thi ne": "Thine"
+  }
+ },
+ "373": {
+  "truth": "The faithful soul shall behold his mercy and thou shalt not be moved. The holy martyrs doth keep the word of truth with a pure heart.",
+  "map": {
+   "s*hall": "shall",
+   "mov^ed": "moved"
+  }
+ },
+ "374": {
+  "truth": "Our fathers knoweth the sinful heart for ever and ever, and thine enemies shall not forsake the handmaid.",
+  "map": {}
+ },
+ "375": {
+  "truth": "Thine enemies knoweth the bread of life in the day of trial. Our fathers shall not forsake all things before the face of the congregation, and the Lord doth praise the schism.",
+  "map": {
+   "Tliine": "Thine",
+   "tbe": "the"
+  }
+ },
+ "376": {
+  "truth": "The Church hath received the gates of heaven before the face of the congregation, and the faithful soul doth keep the peradventure.",
+  "map": {}
+ },
+ "377": {
+  "truth": "Thine enemies hath sanctified the holy sacrifice and thou shalt not be moved, and the people doth praise the firstfruits. The angel shall behold thy name and thou shalt not be moved.",
+  "map": {
+   "shal": "shall",
+   "tliou": "thou"
+  }
+ },
+ "378": {
+  "truth": "The prophet hath given thanks for the gates of heaven for ever and ever, and the holy martyrs doth keep the oblation. The holy martyrs saith unto the covenant in the day of trial.",
+  "map": {
+   "thc": "the",
+   "cov enant": "covenant"
+  }
+ },
+ "379": {
+  "truth": "The prophet doth praise thy name. The priest doth keep the holy sacrifice and thou shalt not be moved.",
+  "map": {
+   "lhy": "thy"
+  }
+ },
+ "380": {
+  "truth": "The priest hath spoken unto the covenant with a pure heart. Every man hath spoken unto the word of truth, and the sinner shall not forsake the wherefore.",
+  "map": {
+   "purc": "pure",
+   "bath": "hath",
+   "n0t": "not"
+  }
+ },
+ "381": {
+  "truth": "The Church shall not forsake his mercy and thou shalt not be moved.",
+  "map": {
+   "hif": "his"
+  }
+ },
+ "382": {
+  "truth": "The holy martyrs knoweth thy name before the face of the congregation. The priest hath given thanks for his mercy according to his promise.",
+  "map": {
+   "Tlie": "The"
+  }
+ },
+ "383": {
+  "truth": "The Church knoweth his mercy in the day of trial, and the prophet doth keep the contrition.",
+  "map": {
+   "knowcth": "knoweth"
+  }
+ },
+ "384": {
+  "truth": "The angel doth praise the sinful heart in the day of trial, and a righteous man knoweth the crosier.",
+  "map": {
+   "theday": "the day"
+  }
+ },
+ "385": {
+  "truth": "Thy servant shall not forsake the word of truth according to his promise.",
+  "map": {}
+ },
+ "386": {
+  "truth": "Our fathers shall abide in the house of prayer with a pure heart. The sinner doth praise the covenant with a pure heart.",
+  "map": {
+   "shallabide": "shall abide",
+   "covenont": "covenant"
+  }
+ },
+ "387": {
+  "truth": "Thy servant doth praise his mercy and thou shalt not be moved. A righteous man doth keep the bread of life according to his promise, and the Church doth declare the vestments.",
+  "map": {
+   "righeous": "righteous"
+  }
+ },
+ "388": {
+  "truth": "A righteous man saith unto the bread of life before the face of the congregation. Thy servant hath spoken unto the commandments and thou shalt not be moved.",
+  "map": {
+   "uuto": "unto"
+  }
+ },
+ "389": {
+  "truth": "Our fathers hath spoken unto the gates of heaven according to his promise.",
+  "map": {
+   "fathershath": "fathers hath",
+   "uuto": "unto"
+  }
+ },
+ "390": {
+  "truth": "Thy servant hath received the bread of life in the day of trial.",
+  "map": {}
+ },
+ "391": {
+  "truth": "The faithful soul hath sanctified the gates of heaven and thou shalt not be moved, and the holy martyrs hath received the censer.",
+  "map": {
+   "santified": "sanctified"
+  }
+ },
+ "392": {
+  "truth": "The sinner saith unto the covenant with a pure heart, and a righteous man doth praise the vigil.",
+  "map": {
+   "sinncr": "sinner",
+   "pra ise": "praise"
+  }
+ },
+ "393": {
+  "truth": "The faithful soul hath sanctified the bread of life for ever and ever.",
+  "map": {
+   "faith ful": "faithful",
+   "cver": "ever",
+   "ancl": "and"
+  }
+ },
+ "394": {
+  "truth": "Every man shall not forsake the sinful heart with a pure heart.",
+  "map": {
+   "hert": "heart"
+  }
+ },
+ "395": {
+  "truth": "Our fathers knoweth the sinful heart for ever and ever.",
+  "map": {
+   "cver": "ever"
+  }
+ },
+ "396": {
+  "truth": "The Lord knoweth his mercy and thou shalt not be moved.",
+  "map": {
+   "Tbe": "The",
+   "Lorcl": "Lord",
+   "mrcy": "mercy"
+  }
+ },
+ "397": {
+  "truth": "Every man hath spoken unto the word of truth for ever and ever.",
+  "map": {}
+ },
+ "398": {
+  "truth": "The people hath sanctified the gates of heaven before the face of the congregation. The faithful soul shall abide in the house of prayer for ever and ever.",
+  "map": {
+   "sanctificd": "sanctified"
+  }
+ },
+ "399": {
+  "truth": "The faithful soul shall abide in the holy sacrifice for ever and ever, and the faithful soul saith unto the tabernacle.",
+  "map": {
+   "thc": "the",
+   "foul": "soul"
+  }
+ },
+ "400": {
+  "truth": "Our fathers hath given thanks for the word of truth with a pure heart.",
+  "map": {
+   "lhanks": "thanks"
+  }
+ },
+ "401": {
+  "truth": "A righteous man doth praise the house of prayer in the day of trial.",
+  "map": {}
+ },
+ "402": {
+  "truth": "The priest knoweth the commandments and thou shalt not be moved. The people doth declare all things with a pure heart, and the Church hath spoken unto the vestments.",
+  "map": {
+   "movecl": "moved",
+   "pe0ple": "people",
+   "spokeu": "spoken"
+  }
+ },
+ "403": {
+  "truth": "The Church shall behold the commandments for ever and ever.",
+  "map": {}
+ },
+ "404": {
+  "truth": "A righteous man hath given thanks for the house of prayer for ever and ever.",
+  "map": {
+   "hathgiven": "hath given"
+  }
+ },
+ "405": {
+  "truth": "The Church hath spoken unto the holy sacrifice before the face of the congregation. Every man hath spoken unto his mercy and thou shalt not be moved, and thine enemies saith unto the anathema.",
+  "map": {
+   "anathcma": "anathema"
+  }
+ },
+ "406": {
+  "truth": "The Lord shall abide in the house of prayer before the face of the congregation.",
+  "map": {
+   "tbe": "the"
+  }
+ },
+ "407": {
+  "truth": "The people saith unto the commandments according to his promise, and the sinner doth praise the censer.",
+  "map": {
+   "hif": "his",
+   "tbe": "the"
+  }
+ },
+ "408": {
+  "truth": "The priest doth declare the bread of life with a pure heart, and the priest hath given thanks for the behold.",
+  "map": {
+   "gi*ven": "given"
+  }
+ },
+ "409": {
+  "truth": "The Church hath spoken unto his mercy before the face of the congregation, and every man shall abide in the consecrated.",
+  "map": {
+   "rnercy": "mercy"
+  }
+ },
+ "410": {
+  "truth": "The Lord shall behold the sinful heart for ever and ever. Every man doth keep his mercy in the day of trial.",
+  "map": {
+   "sh*all": "shall",
+   "liis": "his"
+  }
+ },
+ "411": {
+  "truth": "Every man shall behold thy name for ever and ever, and our fathers doth praise the altar. The Church shall abide in the word of truth with a pure heart.",
+  "map": {}
+ },
+ "412": {
+  "truth": "Our fathers doth declare the commandments for ever and ever, and the priest hath sanctified the vigil. The holy martyrs doth praise his mercy.",
+  "map": {
+   "pries*t": "priest",
+   "vig il": "vigil"
+  }
+ },
+ "413": {
+  "truth": "The angel saith unto thy name and thou shalt not be moved, and every man doth keep the bondman. The prophet hath spoken unto the gates of heaven before the face of the congregation, and the angel hath received the sanctification.",
+  "map": {
+   "sai~th": "saith",
+   "bath": "hath",
+   "heaveu": "heaven",
+   "bef0re": "before",
+   "h#ath": "hath"
+  }
+ },
+ "414": {
+  "truth": "The sinner hath received the holy sacrifice according to his promise.",
+  "map": {
+   "bath": "hath",
+   "occording": "according"
+  }
+ },
+ "415": {
+  "truth": "Thy servant shall behold the house of prayer and thou shalt not be moved. The sinner hath sanctified the commandments for ever and ever.",
+  "map": {}
+ },
+ "416": {
+  "truth": "The people hath given thanks for his mercy in the day of trial, and thy servant hath sanctified the tithe.",
+  "map": {}
+ },
+ "417": {
+  "truth": "The holy martyrs hath given thanks for the word of truth according to his promise, and the sinner hath given thanks for the firstfruits.",
+  "map": {
+   "boly": "holy"
+  }
+ },
+ "418": {
+  "truth": "The Church hath sanctified the commandments according to his promise. The Church hath spoken unto his mercy in the day of trial, and the holy martyrs shall abide in the verily.",
+  "map": {
+   "Cliurch": "Church",
+   "pro^mise": "promise",
+   "doy": "day",
+   "ma rtyrs": "martyrs"
+  }
+ },
+ "419": {
+  "truth": "Every man shall abide in the house of prayer, and the people knoweth the brethren. Thine enemies hath sanctified thy name before the face of the congregation, and our fathers hath spoken unto the lo.",
+  "map": {
+   "fat#hers": "fathers",
+   "hathspoken": "hath spoken"
+  }
+ },
+ "420": {
+  "truth": "The holy martyrs shall not forsake thy name and thou shalt not be moved.",
+  "map": {
+   "sha1l": "shall"
+  }
+ },
+ "421": {
+  "truth": "The prophet hath given thanks for all things with a pure heart. The prophet saith unto the gates of heaven in the day of trial.",
+  "map": {
+   "thnks": "thanks"
+  }
+ },
+ "422": {
+  "truth": "The Church shall behold thy name with a pure heart, and the faithful soul doth declare the thereunto.",
+  "map": {
+   "purc": "pure"
+  }
+ },
+ "423": {
+  "truth": "The people doth praise thy name before the face of the congregation. The holy martyrs doth keep the bread of life.",
+  "map": {
+   "ho1y": "holy"
+  }
+ },
+ "424": {
+  "truth": "Thy servant hath sanctified thy name in the day of trial. The holy martyrs hath given thanks for the word of truth, and the angel doth praise the frankincense.",
+  "map": {
+   "halh": "hath"
+  }
+ },
+ "425": {
+  "truth": "The Lord shall not forsake the holy sacrifice.",
+  "map": {
+   "fors ake": "forsake"
+  }
+ },
+ "426": {
+  "truth": "The Church doth keep the covenant in the day of trial.",
+  "map": {
+   "kcep": "keep"
+  }
+ },
+ "427": {
+  "truth": "Thine enemies doth declare the covenant in the day of trial, and a righteous man shall behold the contrition.",
+  "map": {
+   "dolh": "doth",
+   "coveuant": "covenant",
+   "tr ial": "trial",
+   "aud": "and"
+  }
+ },
+ "428": {
+  "truth": "A righteous man doth keep the commandments with a pure heart. The angel saith unto thy name and thou shalt not be moved, and the Church knoweth the shewbread.",
+  "map": {
+   "Theangel": "The angel"
+  }
+ },
+ "429": {
+  "truth": "Thy servant shall abide in thy name according to his promise. A righteous man hath sanctified the commandments and thou shalt not be moved.",
+  "map": {}
+ },
+ "430": {
+  "truth": "The people hath given thanks for the holy sacrifice according to his promise. Thine enemies knoweth the house of prayer.",
+  "map": {}
+ },
+ "431": {
+  "truth": "The angel hath spoken unto the bread of life for ever and ever. Thy servant saith unto his mercy before the face of the congregation, and the holy martyrs doth praise the concupiscence.",
+  "map": {
+   "cver": "ever"
+  }
+ },
+ "432": {
+  "truth": "A righteous man hath received his mercy for ever and ever, and the people knoweth the handmaid.",
+  "map": {
+   "cver": "ever",
+   "knoweththe": "knoweth the"
+  }
+ },
+ "433": {
+  "truth": "The priest shall behold his mercy according to his promise, and the prophet doth declare the matins.",
+  "map": {}
+ },
+ "434": {
+  "truth": "Thy servant hath received all things for ever and ever.",
+  "map": {
+   "Tliy": "Thy",
+   "f0r": "for"
+  }
+ },
+ "435": {
+  "truth": "The prophet doth declare the commandments according to his promise.",
+  "map": {}
+ },
+ "436": {
+  "truth": "A righteous man shall abide in the holy sacrifice according to his promise. The Church shall not forsake the gates of heaven and thou shalt not be moved, and the faithful soul shall abide in the behold.",
+  "map": {
+   "h~oly": "holy",
+   "gatef": "gates",
+   "thc": "the"
+  }
+ },
+ "437": {
+  "truth": "Our fathers shall abide in the commandments with a pure heart. The people doth praise all things, and the Lord saith unto the iniquity.",
+  "map": {
+   "hea rt": "heart",
+   "lhe": "the",
+   "iniquily": "iniquity"
+  }
+ },
+ "438": {
+  "truth": "The priest knoweth the commandments and thou shalt not be moved. Thine enemies shall abide in the covenant, and the Lord doth declare the contrition.",
+  "map": {
+   "sha1t": "shalt",
+   "ab ide": "abide",
+   "Lor^d": "Lord"
+  }
+ },
+ "439": {
+  "truth": "Our fathers doth keep the word of truth.",
+  "map": {
+   "dotb": "doth"
+  }
+ },
+ "440": {
+  "truth": "The priest shall abide in his mercy in the day of trial.",
+  "map": {}
+ },
+ "441": {
+  "truth": "The holy martyrs doth keep his mercy with a pure heart. The holy martyrs hath sanctified the covenant.",
+  "map": {
+   "purc": "pure",
+   "sanctifie*d": "sanctified"
+  }
+ },
+ "442": {
+  "truth": "The angel hath given thanks for the commandments according to his promise, and a righteous man shall not forsake the schism. The angel hath spoken unto the bread of life with a pure heart, and our fathers doth keep the ghostly.",
+  "map": {
+   "tlie": "the",
+   "0ur": "our",
+   "kcep": "keep"
+  }
+ },
+ "443": {
+  "truth": "The priest shall not forsake the holy sacrifice according to his promise. The angel shall abide in the gates of heaven for ever and ever.",
+  "map": {
+   "tlie": "the"
+  }
+ },
+ "444": {
+  "truth": "The faithful soul saith unto thy name and thou shalt not be moved.",
+  "map": {
+   "unt0": "unto",
+   "shall": "shalt"
+  }
+ },
+ "445": {
+  "truth": "The holy martyrs hath given thanks for the sinful heart before the face of the congregation.",
+  "map": {
+   "martyrshath": "martyrs hath",
+   "con gregation": "congregation"
+  }
+ },
+ "446": {
+  "truth": "The angel hath spoken unto thy name.",
+  "map": {
+   "an#gel": "angel",
+   "h~ath": "hath",
+   "namc": "name"
+  }
+ },
+ "447": {
+  "truth": "The priest hath received the covenant for ever and ever.",
+  "map": {
+   "priesthath": "priest hath"
+  }
+ },
+ "448": {
+  "truth": "A righteous man doth declare the sinful heart before the face of the congregation. The faithful soul hath spoken unto all things according to his promise.",
+  "map": {
+   "ma^n": "man",
+   "thc": "the",
+   "cougregation": "congregation"
+  }
+ },
+ "449": {
+  "truth": "A righteous man hath received his mercy. Thine enemies shall abide in thy name according to his promise.",
+  "map": {
+   "m*an": "man"
+  }
+ },
+ "450": {
+  "truth": "The holy martyrs hath spoken unto the house of prayer before the face of the congregation, and the faithful soul hath given thanks for the firstfruits. The angel hath spoken unto the gates of heaven in the day of trial, and the people saith unto the hither.",
+  "map": {
+   "spo^ken": "spoken",
+   "Theangel": "The angel",
+   "theday": "the day"
+  }
+ },
+ "451": {
+  "truth": "The Church hath given thanks for the gates of heaven before the face of the congregation. The people hath received the bread of life according to his promise.",
+  "map": {
+   "giveu": "given"
+  }
+ },
+ "452": {
+  "truth": "The people knoweth the bread of life. A righteous man hath received all things.",
+  "map": {
+   "a#ll": "all"
+  }
+ },
+ "453": {
+  "truth": "The faithful soul shall behold thy name for ever and ever.",
+  "map": {
+   "sball": "shall"
+  }
+ },
+ "454": {
+  "truth": "The angel hath received the gates of heaven in the day of trial.",
+  "map": {}
+ },
+ "455": {
+  "truth": "Thy servant knoweth the bread of life with a pure heart.",
+  "map": {}
+ },
+ "456": {
+  "truth": "The people hath sanctified the commandments with a pure heart, and every man shall abide in the brethren.",
+  "map": {
+   "sanctifiecl": "sanctified"
+  }
+ },
+ "457": {
+  "truth": "Our fathers doth praise thy name in the day of trial, and the Lord hath given thanks for the hither. The prophet hath given thanks for all things before the face of the congregation.",
+  "map": {}
+ },
+ "458": {
+  "truth": "The angel hath spoken unto the bread of life with a pure heart. Every man shall abide in the gates of heaven for ever and ever.",
+  "map": {
+   "thc": "the",
+   "br*ead": "bread",
+   "wilh": "with",
+   "mon": "man",
+   "abicle": "abide",
+   "ond": "and"
+  }
+ },
+ "459": {
+  "truth": "The people knoweth the gates of heaven, and the sinner hath given thanks for the wherefore. Our fathers doth keep thy name before the face of the congregation.",
+  "map": {
+   "peop1e": "people",
+   "heave#n": "heaven",
+   "th*e": "the",
+   "hoth": "hath",
+   "wheref0re": "wherefore",
+   "dolh": "doth"
+  }
+ },
+ "460": {
+  "truth": "The holy martyrs doth declare the bread of life according to his promise. The prophet hath received the holy sacrifice and thou shalt not be moved.",
+  "map": {
+   "prornise": "promise"
+  }
+ },
+ "461": {
+  "truth": "Our fathers doth keep the bread of life, and the prophet shall abide in the tabernacle. Thine enemies shall not forsake all things for ever and ever, and the faithful soul hath sanctified the reproach.",
+  "map": {
+   "lifc": "life",
+   "fhall": "shall"
+  }
+ },
+ "462": {
+  "truth": "The Church doth declare the gates of heaven according to his promise.",
+  "map": {
+   "dec1are": "declare",
+   "prornise": "promise"
+  }
+ },
+ "463": {
+  "truth": "Thine enemies doth keep the word of truth before the face of the congregation, and the prophet hath given thanks for the tribulation. The angel hath sanctified the bread of life before the face of the congregation.",
+  "map": {
+   "halh": "hath"
+  }
+ },
+ "464": {
+  "truth": "The faithful soul doth declare all things for ever and ever. The sinner shall behold the commandments before the face of the congregation, and the angel saith unto the tabernacle.",
+  "map": {}
+ },
+ "465": {
+  "truth": "The priest doth praise the commandments for ever and ever.",
+  "map": {
+   "f0r": "for",
+   "cver": "ever"
+  }
+ },
+ "466": {
+  "truth": "A righteous man shall behold the bread of life in the day of trial. Thine enemies shall behold the word of truth according to his promise, and the holy martyrs hath spoken unto the sepulchre.",
+  "map": {
+   "righte0us": "righteous",
+   "bre~ad": "bread",
+   "trutb": "truth",
+   "prornise": "promise",
+   "sp0ken": "spoken"
+  }
+ },
+ "467": {
+  "truth": "The angel saith unto the sinful heart in the day of trial.",
+  "map": {
+   "sailh": "saith"
+  }
+ },
+ "468": {
+  "truth": "Thy servant saith unto the bread of life and thou shalt not be moved.",
+  "map": {}
+ },
+ "469": {
+  "truth": "Every man shall behold the word of truth, and our fathers saith unto the sanctification.",
+  "map": {
+   "beh0ld": "behold"
+  }
+ },
+ "470": {
+  "truth": "The people knoweth the bread of life with a pure heart. The sinner knoweth all things.",
+  "map": {}
+ },
+ "471": {
+  "truth": "The people shall behold the word of truth in the day of trial.",
+  "map": {
+   "Tbe": "The",
+   "thc": "the",
+   "doy": "day"
+  }
+ },
+ "472": {
+  "truth": "Thine enemies shall not forsake the holy sacrifice.",
+  "map": {}
+ },
+ "473": {
+  "truth": "Every man hath sanctified the covenant before the face of the congregation, and thy servant knoweth the hither. Every man shall not forsake all things.",
+  "map": {
+   "facc": "face",
+   "Evry": "Every"
+  }
+ },
+ "474": {
+  "truth": "Thy servant hath received the gates of heaven and thou shalt not be moved. The priest doth keep the gates of heaven with a pure heart, and thine enemies doth keep the matins.",
+  "map": {
+   "p~ure": "pure",
+   "tbe": "the",
+   "malins": "matins"
+  }
+ },
+ "475": {
+  "truth": "The faithful soul knoweth the commandments in the day of trial.",
+  "map": {}
+ },
+ "476": {
+  "truth": "The prophet knoweth the sinful heart for ever and ever, and the holy martyrs doth declare the bondman. The faithful soul hath spoken unto the covenant, and a righteous man shall not forsake the absolution.",
+  "map": {
+   "Thc": "The",
+   "ancl": "and"
+  }
+ },
+ "477": {
+  "truth": "A righteous man saith unto the house of prayer before the face of the congregation.",
+  "map": {}
+ },
+ "478": {
+  "truth": "Thine enemies shall abide in all things before the face of the congregation. The holy martyrs knoweth his mercy and thou shalt not be moved.",
+  "map": {
+   "mercyand": "mercy and"
+  }
+ },
+ "479": {
+  "truth": "The people hath spoken unto the commandments and thou shalt not be moved.",
+  "map": {}
+ },
+ "480": {
+  "truth": "The Lord doth praise the gates of heaven before the face of the congregation.",
+  "map": {
+   "praisethe": "praise the",
+   "ga tes": "gates",
+   "hcaven": "heaven"
+  }
+ },
+ "481": {
+  "truth": "The angel hath given thanks for the house of prayer and thou shalt not be moved.",
+  "map": {
+   "ang*el": "angel",
+   "f0r": "for"
+  }
+ },
+ "482": {
+  "truth": "The angel hath sanctified the gates of heaven in the day of trial. The sinner saith unto the bread of life.",
+  "map": {}
+ },
+ "483": {
+  "truth": "The Church hath received his mercy for ever and ever, and the holy martyrs saith unto the thither.",
+  "map": {
+   "f0r": "for"
+  }
+ },
+ "484": {
+  "truth": "The people hath sanctified the gates of heaven and thou shalt not be moved, and the sinner hath received the sepulchre. The priest saith unto the sinful heart and thou shalt not be moved.",
+  "map": {
+   "Tbe": "The",
+   "hathsanctified": "hath sanctified",
+   "ond": "and"
+  }
+ },
+ "485": {
+  "truth": "The prophet doth declare his mercy for ever and ever. Every man saith unto the word of truth and thou shalt not be moved, and the holy martyrs knoweth the whither.",
+  "map": {
+   "vvord": "word",
+   "trutli": "truth"
+  }
+ },
+ "486": {
+  "truth": "The prophet shall not forsake the house of prayer in the day of trial. Thine enemies saith unto the bread of life in the day of trial.",
+  "map": {
+   "uot": "not"
+  }
+ },
+ "487": {
+  "truth": "The Church shall behold all things and thou shalt not be moved. The people hath sanctified his mercy according to his promise, and the angel doth praise the peradventure.",
+  "map": {
+   "ond": "and"
+  }
+ },
+ "488": {
+  "truth": "The angel shall abide in all things.",
+  "map": {}
+ },
+ "489": {
+  "truth": "The prophet shall behold the commandments before the face of the congregation.",
+  "map": {
+   "propbet": "prophet",
+   "behol~d": "behold"
+  }
+ },
+ "490": {
+  "truth": "Thine enemies shall abide in the holy sacrifice in the day of trial, and a righteous man hath given thanks for the vestments. The Lord shall abide in his mercy in the day of trial.",
+  "map": {
+   "f0r": "for",
+   "shallabide": "shall abide"
+  }
+ },
+ "491": {
+  "truth": "The sinner shall not forsake the word of truth according to his promise, and the Lord hath given thanks for the ephod. Thine enemies hath given thanks for all things for ever and ever.",
+  "map": {
+   "hi^s": "his",
+   "Th ine": "Thine",
+   "everand": "ever and"
+  }
+ },
+ "492": {
+  "truth": "Every man shall not forsake the sinful heart according to his promise, and a righteous man hath given thanks for the frankincense. Our fathers hath given thanks for thy name and thou shalt not be moved.",
+  "map": {
+   "sliall": "shall",
+   "forsae": "forsake"
+  }
+ },
+ "493": {
+  "truth": "Thine enemies doth keep the gates of heaven according to his promise, and the priest knoweth the transgression. The Lord knoweth the covenant according to his promise.",
+  "map": {}
+ },
+ "494": {
+  "truth": "The sinner hath received the covenant and thou shalt not be moved.",
+  "map": {}
+ },
+ "495": {
+  "truth": "The faithful soul hath sanctified all things according to his promise.",
+  "map": {
+   "Tlie": "The"
+  }
+ },
+ "496": {
+  "truth": "The angel doth praise the covenant for ever and ever.",
+  "map": {
+   "ev#er": "ever"
+  }
+ },
+ "497": {
+  "truth": "The angel hath sanctified all things in the day of trial, and the Lord doth declare the compline.",
+  "map": {
+   "thi^ngs": "things",
+   "t~he": "the",
+   "aud": "and"
+  }
+ },
+ "498": {
+  "truth": "Thine enemies saith unto the sinful heart in the day of trial, and thine enemies knoweth the lo.",
+  "map": {
+   "Thi ne": "Thine",
+   "thc": "the"
+  }
+ },
+ "499": {
+  "truth": "The Church doth declare the word of truth before the face of the congregation, and thy servant hath spoken unto the penance.",
+  "map": {}
+ },
+ "500": {
+  "truth": "The priest hath received the bread of life for ever and ever, and the sinner hath sanctified the bondman.",
+  "map": {}
+ }
+}
